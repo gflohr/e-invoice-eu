@@ -1,5 +1,6 @@
 import { beforeEach, describe, expect, it } from 'vitest';
 
+import { invoiceSchema } from '../invoice/invoice.schema';
 import { Logger } from '../logger.interface';
 import { FormatCIUSROUBLService } from './format-cius-ro-ubl.service';
 
@@ -26,5 +27,20 @@ describe('CIUS-RO-UBL', () => {
 
 	it('should have the syntax UBL', () => {
 		expect(service.syntax).toBe('UBL');
+	});
+
+	it('should not require endpoint ids', () => {
+		const schema = structuredClone(invoiceSchema);
+		service.patchSchema(schema);
+
+		const properties = schema.properties['ubl:Invoice'].properties;
+		expect(
+			properties['cac:AccountingSupplierParty'].properties['cac:Party']
+				.required,
+		).not.toContain('cbc:EndpointID');
+		expect(
+			properties['cac:AccountingCustomerParty'].properties['cac:Party']
+				.required,
+		).not.toContain('cbc:EndpointID');
 	});
 });
