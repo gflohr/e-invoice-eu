@@ -1,6 +1,7 @@
 import { Logger } from '../logger.interface';
 import { EInvoiceFormat } from './format.e-invoice-format.interface';
 import { FormatCIIService } from './format-cii.service';
+import { FormatCIUSROUBLService } from './format-cius-ro-ubl.service';
 import { FormatFacturXBasicService } from './format-factur-x-basic.service';
 import { FormatFacturXBasicWLService } from './format-factur-x-basic-wl.service';
 import { FormatFacturXEN16931Service } from './format-factur-x-en16931.service';
@@ -51,6 +52,7 @@ export class FormatFactoryService {
 		[key: string]: new (logger: Logger) => EInvoiceFormat;
 	} = {
 		CII: FormatCIIService,
+		'CIUS-RO-UBL': FormatCIUSROUBLService,
 		'Factur-X-Basic': FormatFacturXBasicService,
 		'Factur-X-Basic WL': FormatFacturXBasicWLService,
 		'Factur-X-EN16931': FormatFacturXEN16931Service,
