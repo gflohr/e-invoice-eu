@@ -39,6 +39,11 @@ async function testAll() {
 
 	for (const format of allFormats) {
 		// for (const format of facturXFormats) {
+		if (format.match(/^CIUS-RO-/)) {
+			// The examples are German invoices that cannot meet the
+			// Romanian rules.
+			continue;
+		}
 		const extension = format.match(/Factur-X-/) ? 'pdf' : 'xml';
 
 		for (const example of examples) {
