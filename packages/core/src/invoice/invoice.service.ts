@@ -1,5 +1,6 @@
-import Ajv2019 from 'ajv/dist/2019';
+import Ajv2019, { ValidateFunction } from 'ajv/dist/2019';
 import { ExpandObject } from 'xmlbuilder2/lib/interfaces';
+import { EInvoiceFormat } from '../format/format.e-invoice-format.interface';
 import { FormatFactoryService } from '../format/format.factory.service';
 import { Logger } from '../logger.interface';
 import { ValidationService } from '../validation';
@@ -182,6 +183,47 @@ export type InvoiceServiceOptions = {
 };
 
 /**
+ * Compiled invoice validators, keyed by the normalised format name.
+ *
+ * Compiling the invoice schema is expensive and dominates the time needed
+ * for generating an invoice. The patched schema only depends on the
+ * format, and validation is synchronous, so the compiled validators can
+ * safely be shared between calls and service instances.
+ */
+const validators = new Map<string, ValidateFunction<Invoice>>();
+
+/**
+ * Gets the cached validator for a format, compiling it on first use.
+ *
+ * @param format - The normalised format name.
+ * @param formatter - The format service used for patching the schema.
+ *
+ * @returns The compiled validator.
+ *
+ * @internal
+ */
+function getValidator(
+	format: string,
+	formatter: EInvoiceFormat,
+): ValidateFunction<Invoice> {
+	let validator = validators.get(format);
+	if (!validator) {
+		const ajv = new Ajv2019({
+			strict: true,
+			allErrors: true,
+			useDefaults: true,
+		});
+
+		const schema = structuredClone(invoiceSchema);
+		formatter.patchSchema(schema);
+		validator = ajv.compile(schema);
+		validators.set(format, validator);
+	}
+
+	return validator;
+}
+
+/**
  * Render an e-invoice from either an {@link Invoice} object or a spreadsheet
  * and a {@link Mapping}.
  */
@@ -246,15 +288,7 @@ export class InvoiceService {
 			options.format,
 		);
 
-		const ajv = new Ajv2019({
-			strict: true,
-			allErrors: true,
-			useDefaults: true,
-		});
-
-		const schema = structuredClone(invoiceSchema);
-		formatter.patchSchema(schema);
-		const validator = ajv.compile(schema);
+		const validator = getValidator(options.format, formatter);
 		const invoice = this.validationService.validate(
 			'invoice data',
 			validator,
