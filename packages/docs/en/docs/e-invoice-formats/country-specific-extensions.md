@@ -76,7 +76,8 @@ contracts and, when the place of supply is in Romania, to invoices to
 businesses established or registered for VAT in Romania, to public
 institutions, and, since 2025, to consumers. These invoices have to follow
 the Romanian CIUS (RO_CIUS). Use the format `CIUS-RO-UBL` for them. It sets
-the customization ID that ANAF expects.
+the customization ID that ANAF expects, but only if the invoice data has no
+`cbc:CustomizationID` of its own.
 
 As with every CIUS, E-Invoice-EU does not check the Romanian business rules.
 The most important ones are:
