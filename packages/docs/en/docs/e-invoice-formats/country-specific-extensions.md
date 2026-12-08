@@ -69,11 +69,14 @@ of the invoice data adheres to the stipulations of the standard.
 
 ## Romania
 
-In Romania, invoices between businesses established in Romania, invoices to
-public authorities, and, since 2025, invoices to consumers must be submitted
-to RO e-Factura, the national e-invoicing system of the tax authority ANAF.
-They have to follow the Romanian CIUS (RO_CIUS). Use the format `CIUS-RO-UBL`
-for them. It sets the customization ID that ANAF expects.
+In Romania, businesses established in Romania have to submit their invoices
+to RO e-Factura, the national e-invoicing system of the tax authority ANAF,
+with a few exceptions. This applies to invoices under public procurement
+contracts and, when the place of supply is in Romania, to invoices to
+businesses established or registered for VAT in Romania, to public
+institutions, and, since 2025, to consumers. These invoices have to follow
+the Romanian CIUS (RO_CIUS). Use the format `CIUS-RO-UBL` for them. It sets
+the customization ID that ANAF expects.
 
 As with every CIUS, E-Invoice-EU does not check the Romanian business rules.
 The most important ones are:
@@ -87,12 +90,12 @@ The most important ones are:
 - Seller and buyer need a street (`cbc:StreetName`) and a city (BR-RO-081,
   BR-RO-082, BR-RO-091, BR-RO-092). A delivery address needs a street, a city,
   and the county (BR-RO-180, BR-RO-201, BR-RO-211).
-- The seller needs a VAT identifier or a tax registration identifier
-  (BR-RO-065), the buyer a VAT identifier or a legal registration identifier
-  (BR-RO-120). For consumers, the legal registration identifier is the personal
-  numeric code (CNP), or `0000000000000` if the consumer did not give it. ANAF
-  also checks the check digit of Romanian tax identification numbers
-  (CUI/CIF).
+- The seller needs a VAT identifier, a tax registration identifier, or the
+  VAT identifier of its tax representative (BR-RO-065), the buyer a VAT
+  identifier or a legal registration identifier (BR-RO-120). For consumers,
+  the legal registration identifier is the personal numeric code (CNP), or
+  `0000000000000` if the consumer did not give it. ANAF also checks the check
+  digit of Romanian tax identification numbers (CUI/CIF).
 - If the invoice currency is not RON, the VAT accounting currency
   (`cbc:TaxCurrencyCode`) must be RON (BR-RO-030), and the total VAT amount
   must also be given in RON (BT-111).
