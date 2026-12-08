@@ -28,6 +28,9 @@ data.
 The pure XML formats of the German XRECHNUNG are XRECHNUNG-UBL and
 XRECHNUNG-CII.
 
+The Romanian CIUS (RO_CIUS) is mandatory for invoices in the Romanian
+RO e-Factura system. The format CIUS-RO-UBL sets its customization ID.
+
 ## Business Terms (BT)
 
 - Unique identifiers for invoice fields.

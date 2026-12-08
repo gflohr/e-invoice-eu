@@ -41,6 +41,7 @@ e-invoice-eu/
 
 - CII (XML)
 - UBL (XML)
+- CIUS-RO-UBL (XML)
 - Factur-X-Minimum (PDF/A, CII)
 - Factur-X-Basic-WL (PDF/A, CII)
 - Factur-X-Basic (PDF/A, CII)
