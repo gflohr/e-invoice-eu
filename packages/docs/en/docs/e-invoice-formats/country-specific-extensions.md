@@ -73,8 +73,7 @@ In Romania, invoices between businesses established in Romania, invoices to
 public authorities, and, since 2025, invoices to consumers must be submitted
 to RO e-Factura, the national e-invoicing system of the tax authority ANAF.
 They have to follow the Romanian CIUS (RO_CIUS). Use the format `CIUS-RO-UBL`
-for them. It sets the customization ID that ANAF expects and, unlike `UBL`,
-does not require electronic addresses (`cbc:EndpointID`) for seller and buyer.
+for them. It sets the customization ID that ANAF expects.
 
 As with every CIUS, E-Invoice-EU does not check the Romanian business rules.
 The most important ones are:
