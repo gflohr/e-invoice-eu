@@ -146,6 +146,7 @@ check all legal requirements before you use them.
 | [ZUGFeRD Community](https://www.zugferd-community.net/en/login) | ✅ | ✅ | ❌ | Registration required |
 | [FNFE Service Validator](https://services.fnfe-mpe.org/) | ✅ | ✅ | ❌ | Registration required |
 | [W System](https://wsystem.dev/ ) | ✅ | ✅ | ✅ | Paid service with free tier, API key required after 20 validations per day | 
+| [FacturNorm](https://facturnorm.com/en/validate) | ✅ | ✅ | ✅ | based on [KoSIT](#kosit-validator) validator + veraPDF PDF/A-3b check; EU REST API (20 req/day free) and browser-local viewer |
 
 <sup>1</sup> Invoice XML must be extracted for upload<br />
 <sup>2</sup> SOAP (not REST)
