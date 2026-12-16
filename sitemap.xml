@@ -6,17 +6,87 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
+    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/e-invoice-formats/country-specific-extensions/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
     <loc>https://gflohr.github.io/e-invoice-eu/</loc>
     <lastmod></lastmod>
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/e-invoice-formats/</loc>
+    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/service/deployment/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/cli/getting-help/</loc>
+    <loc>https://gflohr.github.io/e-invoice-eu/</loc>
+    <lastmod></lastmod>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://gflohr.github.io/e-invoice-eu/</loc>
+    <lastmod></lastmod>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/other/faq/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://gflohr.github.io/e-invoice-eu/</loc>
+    <lastmod></lastmod>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/cli/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://gflohr.github.io/e-invoice-eu/</loc>
+    <lastmod></lastmod>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/cli/commands/schema/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/other/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/details/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/details/validation/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/basics/supported-formats/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://gflohr.github.io/e-invoice-eu/</loc>
+    <lastmod></lastmod>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://gflohr.github.io/e-invoice-eu/</loc>
+    <lastmod></lastmod>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/cli/installation/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
   </url>
@@ -41,17 +111,22 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/</loc>
+    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/service/other-endpoints/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/e-invoice-formats/cii/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <loc>https://gflohr.github.io/e-invoice-eu/</loc>
+    <lastmod></lastmod>
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/details/internal-format/</loc>
+    <loc>https://gflohr.github.io/e-invoice-eu/</loc>
+    <lastmod></lastmod>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
   </url>
@@ -71,43 +146,18 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/service/</loc>
+    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/other/business-terms/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/basics/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
   </url>
   <url>
     <loc>https://gflohr.github.io/e-invoice-eu/</loc>
     <lastmod></lastmod>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/service/deployment/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/cli/installation/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://gflohr.github.io/e-invoice-eu/</loc>
-    <lastmod></lastmod>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/other/browser-example/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://gflohr.github.io/e-invoice-eu/</loc>
-    <lastmod></lastmod>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/basics/ai-supported-documentation/</loc>
-    <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
   </url>
   <url>
@@ -116,57 +166,12 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/details/</loc>
+    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/basics/ai-supported-documentation/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/other/faq/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://gflohr.github.io/e-invoice-eu/</loc>
-    <lastmod></lastmod>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://gflohr.github.io/e-invoice-eu/</loc>
-    <lastmod></lastmod>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://gflohr.github.io/e-invoice-eu/</loc>
-    <lastmod></lastmod>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://gflohr.github.io/e-invoice-eu/</loc>
-    <lastmod></lastmod>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://gflohr.github.io/e-invoice-eu/</loc>
-    <lastmod></lastmod>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://gflohr.github.io/e-invoice-eu/</loc>
-    <lastmod></lastmod>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://gflohr.github.io/e-invoice-eu/</loc>
-    <lastmod></lastmod>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/cli/commands/schema/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/details/validation/</loc>
+    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/e-invoice-formats/cii/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
   </url>
@@ -191,53 +196,13 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://gflohr.github.io/e-invoice-eu/</loc>
-    <lastmod></lastmod>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://gflohr.github.io/e-invoice-eu/</loc>
-    <lastmod></lastmod>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/service/other-endpoints/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/cli/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/details/mapping/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/other/e-invoice-eu-library/</loc>
+    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
   </url>
   <url>
     <loc>https://gflohr.github.io/e-invoice-eu/</loc>
     <lastmod></lastmod>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://gflohr.github.io/e-invoice-eu/</loc>
-    <lastmod></lastmod>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://gflohr.github.io/e-invoice-eu/</loc>
-    <lastmod></lastmod>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/</loc>
-    <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
   </url>
   <url>
@@ -246,7 +211,22 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/other/business-terms/</loc>
+    <loc>https://gflohr.github.io/e-invoice-eu/</loc>
+    <lastmod></lastmod>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://gflohr.github.io/e-invoice-eu/</loc>
+    <lastmod></lastmod>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://gflohr.github.io/e-invoice-eu/</loc>
+    <lastmod></lastmod>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/e-invoice-formats/hybrid-vs-xml/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
   </url>
@@ -256,7 +236,7 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/cli/commands/transform/</loc>
+    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/cli/getting-help/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
   </url>
@@ -271,6 +251,11 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
+    <loc>https://gflohr.github.io/e-invoice-eu/</loc>
+    <lastmod></lastmod>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
     <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/cli/commands/format/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
@@ -281,7 +266,12 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/other/</loc>
+    <loc>https://gflohr.github.io/e-invoice-eu/</loc>
+    <lastmod></lastmod>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/e-invoice-formats/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
   </url>
@@ -301,8 +291,13 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://gflohr.github.io/e-invoice-eu/</loc>
-    <lastmod></lastmod>
+    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/service/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/other/e-invoice-eu-library/</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
   </url>
   <url>
@@ -311,12 +306,32 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
+    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/other/browser-example/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/cli/commands/transform/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
     <loc>https://gflohr.github.io/e-invoice-eu/</loc>
     <lastmod></lastmod>
     <changefreq>daily</changefreq>
   </url>
   <url>
-    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/e-invoice-formats/country-specific-extensions/</loc>
+    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/details/mapping/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://gflohr.github.io/e-invoice-eu/</loc>
+    <lastmod></lastmod>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/details/internal-format/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
   </url>
@@ -328,21 +343,6 @@
   <url>
     <loc>https://gflohr.github.io/e-invoice-eu/</loc>
     <lastmod></lastmod>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/basics/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/e-invoice-formats/hybrid-vs-xml/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://gflohr.github.io/e-invoice-eu//e-invoice-eu/en/docs/basics/supported-formats/</loc>
-    <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
   </url>
 </urlset>
