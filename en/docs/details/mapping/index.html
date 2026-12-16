@@ -6,7 +6,7 @@
   <link
 	rel="alternate"
 	hreflang="de"
-	href="/e-invoice-eu/de/docs/details/mapping/"
+	href=""
 /> 
 <meta name="description" content="Mapping definitions map data from spreadsheet cells to invoice data fields." />
 <title>Mapping</title>
@@ -31,7 +31,7 @@
 
 	
 
-  <link href="/e-invoice-eu/assets/bundle.min.css?1797439189" rel="stylesheet">
+  <link href="/e-invoice-eu/assets/bundle.min.css?1797439976" rel="stylesheet">
 
 
 
@@ -325,21 +325,21 @@ later.</p>
 
 
 <pre class="language-yaml line-numbers"><code>meta:
-    sectionColumn:
-        Invoice: K
-    emtpy: [&#39;[:empty:]&#39;, &#39;%no-no-nothing%&#39;],
+sectionColumn:
+Invoice: K
+emtpy: [&#39;[:empty:]&#39;, &#39;%no-no-nothing%&#39;],
 ubl:Invoice:
-    cbc:ID: =Invoice.D7
-    cbc:IssueDate: =F7
-    cac:InvoiceLine:
-        section: :Line
-        cbc:ID: =Invoice:Line.A1
-        cbc:Note: =Invoice.M3
-        cac:Item:
-            cbcName: =Line.B1
-        cac:Price:
-            cbc:PriceAmount: =Invoice:Line.F1
-            cbc:PriceAmount@currencyCode: EUR</code></pre>
+cbc:ID: =Invoice.D7
+cbc:IssueDate: =F7
+cac:InvoiceLine:
+section: :Line
+cbc:ID: =Invoice:Line.A1
+cbc:Note: =Invoice.M3
+cac:Item:
+cbcName: =Line.B1
+cac:Price:
+cbc:PriceAmount: =Invoice:Line.F1
+cbc:PriceAmount@currencyCode: EUR</code></pre>
 
 
 
@@ -385,7 +385,7 @@ must be a string. That means that numbers must be put into quotes, for example:<
 
 
 <pre class="language-yaml"><code>ubl:Invoice:
-    cbc:InvoiceTypeCode: &#39;380&#39;</code></pre>
+cbc:InvoiceTypeCode: &#39;380&#39;</code></pre>
 
 
 
@@ -430,10 +430,10 @@ references.</p>
 
 
 <pre class="language-yaml"><code>ubl:Invoice:
-    cac:InvoiceLine:
-        section: :Line
-        cbc:ID: =:Line.A1
-        cbc:Note: =SomeSheet.Q23</code></pre>
+cac:InvoiceLine:
+section: :Line
+cbc:ID: =:Line.A1
+cbc:Note: =SomeSheet.Q23</code></pre>
 
 
 
@@ -654,7 +654,7 @@ code. This simplifies the spreadsheet but makes your process more error-prone.</
 		</li>
 		 
 		<li>
-			<a href="/e-invoice-eu/de/docs/details/mapping/">
+			<a href="">
 				<i class="bi-translate"></i>
 				Diese Seite auf Deutsch lesen
 			</a>
@@ -671,7 +671,7 @@ code. This simplifies the spreadsheet but makes your process more error-prone.</
 		
 		<li>
 			
-			<a href="/e-invoice-eu/en/docs/basics/general-mode-of-operation/">General Mode of Operation</a>
+			<a href=""></a>
 			
 		</li>
 		
@@ -757,7 +757,7 @@ code. This simplifies the spreadsheet but makes your process more error-prone.</
 		
 		<li>
 			
-			<a href="/e-invoice-eu/en/docs/cli/commands/invoice/">The Command &quot;invoice&quot;</a>
+			<a href=""></a>
 			
 		</li>
 		
@@ -769,7 +769,7 @@ code. This simplifies the spreadsheet but makes your process more error-prone.</
 		
 		<li>
 			
-			<a href="/e-invoice-eu/en/docs/cli/commands/validate/">The Command &quot;validate&quot;</a>
+			<a href=""></a>
 			
 		</li>
 		
@@ -803,7 +803,7 @@ code. This simplifies the spreadsheet but makes your process more error-prone.</
 		
 		<li>
 			
-			<a href="/e-invoice-eu/en/docs/service/creating-invoices/">Creating Invoices</a>
+			<a href=""></a>
 			
 		</li>
 		
@@ -815,7 +815,7 @@ code. This simplifies the spreadsheet but makes your process more error-prone.</
 		
 		<li>
 			
-			<a href="/e-invoice-eu/en/docs/service/api-documentation/">API Documentation</a>
+			<a href=""></a>
 			
 		</li>
 		
@@ -1008,7 +1008,7 @@ code. This simplifies the spreadsheet but makes your process more error-prone.</
  
 
 
-  <script src="/e-invoice-eu/assets/bundle.min.js?1797439189" type="text/javascript"></script>
+  <script src="/e-invoice-eu/assets/bundle.min.js?1797439976" type="text/javascript"></script>
 
 
 
