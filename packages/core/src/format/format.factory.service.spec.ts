@@ -38,10 +38,17 @@ describe('XRECHNUNG-UBL', () => {
 		).toBeDefined();
 	});
 
+	it('should create a CIUS-RO-UBL format service', () => {
+		expect(
+			service.createFormatService('CIUS-RO-UBL', logger),
+		).toBeDefined();
+	});
+
 	it('should list all formats alphabetically', () => {
 		const allFormats = service.listFormatServices().map(f => f.name);
 		expect(allFormats).toEqual([
 			'CII',
+			'CIUS-RO-UBL',
 			'Factur-X-Basic',
 			'Factur-X-Basic WL',
 			'Factur-X-EN16931',

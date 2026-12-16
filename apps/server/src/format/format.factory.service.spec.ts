@@ -63,6 +63,7 @@ describe('XRECHNUNG-UBL', () => {
 		const allFormats = service.listFormatServices().map(f => f.name);
 		expect(allFormats).toEqual([
 			'CII',
+			'CIUS-RO-UBL',
 			'Factur-X-Basic',
 			'Factur-X-Basic WL',
 			'Factur-X-EN16931',

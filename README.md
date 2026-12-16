@@ -69,6 +69,7 @@ browser](https://gflohr.github.io/e-invoice-eu/en/docs/other/browser-example/).
 You can currently create e-invoices in these formats:
 
 - `CII`: customization id `urn:cen.eu:en16931:2017`
+- `CIUS-RO-UBL`: customization id `urn:cen.eu:en16931:2017#compliant#urn:efactura.mfinante.ro:CIUS-RO:1.0.1`
 - `Factur-X-Minimum` customization id `urn:factur-x.eu:1p0:minimum`
 - `Factur-X-BasicWL` customization id `urn:factur-x.eu:1p0:basicwl`
 - `Factur-X-Basic-WL` is an alias for `Factur-X-BasicWL`
