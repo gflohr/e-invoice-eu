@@ -7,7 +7,7 @@
 - 5ca6ad6: Output originator doc reference (BT-17) for CII and merge it with additional document references (BT-18).
 - 844411e: Transform ItemClassificationCode@listVersionID to CII.
 - 179ab33: Upgrade all dependencies to latest.
-  
+
   Exceptions TypeScript (because of NestJS) and minimatch (because of TypeDoc).
 - 5ca6ad6: Output document level despatch advice reference (BT-16) for CII.
 - 5ca6ad6: Lower Factur-X/ZUGFeRD conformance level for project reference (BT-11) to EN16931.
@@ -27,7 +27,7 @@
 ### Patch Changes
 
 - 5a9f555: Relax schema for top-level note elements.
-  
+
   The top-level elements `cbc:Note` and `x-cii:SubjectCode` can now either be
   single string values or arrays of strings.
 - 831f2b9: Upgrade all dependencies to latest.
@@ -38,10 +38,10 @@
 ### Patch Changes
 
 - 443dfaa: Fix PDF/A output intent.
-  
+
   Add number of components in the embedded colour profile.
 - 5077836: Upgrade all dependencies to latest.
-  
+
   Exception: TypeScript. TypeScript 7 is still incomptabile with NestJS.
 
 ## 3.4.0
@@ -49,14 +49,14 @@
 ### Minor Changes
 
 - 368ee30: Allow overriding invoice metadata.
-  
+
   This is only implemented for the library, because it is an experimental
   feature that will likely vanish in the next major release.
 
 ### Patch Changes
 
 - 4dbbbfd: Upgrade all dependencies to latest.
-  
+
   Exceptions: TypeScript because of NodeJS and pnpm because of pipeline
   failures for Windows.
 
@@ -78,7 +78,7 @@ No changes in this release.
 
 - a9aa0e4: escape at-sign in branch trigger
 - 3c6eefa: upgrade all dependencies to latest
-  
+
   Exception: TypeScript because of NestJS.
 
 ## 3.3.0
@@ -86,7 +86,7 @@ No changes in this release.
 ### Minor Changes
 
 - 77fffdf: Map creditor reference ID correctly.
-  
+
   A supplier or payee party ID with `@schemeID=SEPA` is now mapped to the CII
   creditor reference ID (BT-90). The payee party ID has precedence over the
   supplier party ID. If multiple conflicting supplier party `@schemeID=SEPA` are
@@ -98,7 +98,7 @@ No changes in this release.
 
 - 7c0cb64: Update Docker base image to node:26-alpine.
 - 8074c15: Upgrade all dependencies.
-  
+
   Exception: TypeScript. NestJS still does not work with TypeScript 7.
   Upgrading the TypeScript versions in the other workspaces fails, see
   https://github.com/nestjs/nest-cli/issues/3549.

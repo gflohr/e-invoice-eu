@@ -1,17 +1,17 @@
 import * as XLSX from '@e965/xlsx';
 import Ajv2019, {
-	ErrorObject,
-	JSONSchemaType,
-	ValidateFunction,
+	type ErrorObject,
+	type JSONSchemaType,
+	type ValidateFunction,
 	ValidationError,
 } from 'ajv/dist/2019';
 import * as jsonpath from 'jsonpath-plus';
-import { ExpandObject } from 'xmlbuilder2/lib/interfaces';
+import type { ExpandObject } from 'xmlbuilder2/lib/interfaces';
 import { FormatFactoryService } from '../format/format.factory.service';
-import { Invoice, invoiceSchema } from '../invoice';
-import { Logger } from '../logger.interface';
+import { type Invoice, invoiceSchema } from '../invoice';
+import type { Logger } from '../logger.interface';
 import { ValidationService } from '../validation';
-import { Mapping, MappingMetaInformation } from './mapping.interface';
+import type { Mapping, MappingMetaInformation } from './mapping.interface';
 import { mappingValueRe, sectionReferenceRe } from './mapping.regex';
 import { mappingSchema } from './mapping.schema';
 

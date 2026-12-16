@@ -1,3 +1,3 @@
 ---
-main: /en/docs/other/faq.md
----
+
+## main: /en/docs/other/faq.md

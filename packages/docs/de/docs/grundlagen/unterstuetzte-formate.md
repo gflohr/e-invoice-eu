@@ -1,3 +1,3 @@
 ---
-main: /en/docs/basics/supported-formats.md
----
+
+## main: /en/docs/basics/supported-formats.md

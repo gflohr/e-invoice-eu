@@ -1,3 +1,3 @@
 ---
-main: /en/docs/basics/disclaimer.md
----
+
+## main: /en/docs/basics/disclaimer.md

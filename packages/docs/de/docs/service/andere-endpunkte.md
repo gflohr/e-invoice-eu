@@ -1,3 +1,3 @@
 ---
-main: /en/docs/service/other-endpoints.md
----
+
+## main: /en/docs/service/other-endpoints.md

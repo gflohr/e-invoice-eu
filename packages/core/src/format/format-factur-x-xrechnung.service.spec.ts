@@ -1,6 +1,6 @@
 import { beforeEach, describe, expect, it } from 'vitest';
 
-import { Logger } from '../logger.interface';
+import type { Logger } from '../logger.interface';
 import { FULL_CII } from './format-cii.service';
 import { FormatFacturXXRechnungService } from './format-factur-x-xrechnung.service';
 

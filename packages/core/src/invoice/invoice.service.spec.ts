@@ -1,7 +1,7 @@
-import { ErrorObject, ValidationError } from 'ajv/dist/2019';
+import { type ErrorObject, ValidationError } from 'ajv/dist/2019';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { ValidationService } from '../validation/validation.service';
-import { Invoice } from './invoice.interface';
+import type { Invoice } from './invoice.interface';
 import { InvoiceService } from './invoice.service';
 
 describe('InvoiceService', () => {

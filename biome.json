@@ -43,7 +43,8 @@
 				"noNamespace": "error",
 				"useArrayLiterals": "error",
 				"useAsConstAssertion": "error",
-				"useConst": "error"
+				"useConst": "error",
+				"useImportType": "error"
 			},
 			"suspicious": {
 				"noClassAssign": "off",

@@ -1,4 +1,5 @@
 ---
+
 title: Internal Format
 name: internal-format
 section: details
@@ -165,13 +166,13 @@ specifying the [supplier's name](https://docs.peppol.eu/poacc/billing/3.0/syntax
 
 [% FILTER $Highlight "language-markup" "line-numbers" %]
 <ubl:Invoice>
-	<cac:AccountingSupplierParty>
-		<cac:Party>
-			<cbc:PartyName>
-				Acme Ltd.
-			</cbc:PartyName>
-		</cac:Party>
-	</cac:AccountingSupplierParty>
+<cac:AccountingSupplierParty>
+<cac:Party>
+<cbc:PartyName>
+Acme Ltd.
+</cbc:PartyName>
+</cac:Party>
+</cac:AccountingSupplierParty>
 </ubl:Invoice>
 [% END %]
 
@@ -183,13 +184,13 @@ This translates into JSON like this:
 
 [% FILTER $Highlight "language-json" "line-numbers" %]
 {
-	"ubl:Invoice": {
-		"cac:AccountingSupplierParty": {
-			"cac:Party": {
-				"cbc:PartyName": "Acme Ltd."
-			}
-		}
-	}
+"ubl:Invoice": {
+"cac:AccountingSupplierParty": {
+"cac:Party": {
+"cbc:PartyName": "Acme Ltd."
+}
+}
+}
 }
 [% END %]
 
@@ -207,18 +208,18 @@ repeated. Take for example invoice line items:
 <!--qgoda-no-xgettext-->
 [% FILTER $Highlight "language-markup" "line-numbers" %]
 <ubl:Invoice>
-	<cac:InvoiceLine>
-		<cbc:ID>1</cbc:ID>
-		<cbc:AccountingCost>100:1</cbc:AccountingCost>
-	</cac:InvoiceLine>
-	<cac:InvoiceLine>
-		<cbc:ID>2</cbc:ID>
-		<cbc:AccountingCost>200:2</cbc:AccountingCost>
-	</cac:InvoiceLine>
-	<cac:InvoiceLine>
-		<cbc:ID>3</cbc:ID>
-		<cbc:AccountingCost>300:3</cbc:AccountingCost>
-	</cac:InvoiceLine>
+<cac:InvoiceLine>
+<cbc:ID>1</cbc:ID>
+<cbc:AccountingCost>100:1</cbc:AccountingCost>
+</cac:InvoiceLine>
+<cac:InvoiceLine>
+<cbc:ID>2</cbc:ID>
+<cbc:AccountingCost>200:2</cbc:AccountingCost>
+</cac:InvoiceLine>
+<cac:InvoiceLine>
+<cbc:ID>3</cbc:ID>
+<cbc:AccountingCost>300:3</cbc:AccountingCost>
+</cac:InvoiceLine>
 </ubl:Invoice>
 [% END %]
 <!--/qgoda-no-xgettext-->
@@ -230,22 +231,22 @@ The transformation into JSON is straightforward:
 <!--qgoda-no-xgettext-->
 [% FILTER $Highlight "language-json" "line-numbers" %]
 {
-	"ubl:Invoice": {
-		"cac:InvoiceLine": [
-			{
-				"cbc:ID": "1",
-				"cbc:AccountingCost": "100:1",
-			},
-			{
-				"cbc:ID": "2",
-				"cbc:AccountingCost": "200:3",
-			},
-			{
-				"cbc:ID": "3",
-				"cbc:AccountingCost": "300:3",
-			},
-		]
-	}
+"ubl:Invoice": {
+"cac:InvoiceLine": [
+{
+"cbc:ID": "1",
+"cbc:AccountingCost": "100:1",
+},
+{
+"cbc:ID": "2",
+"cbc:AccountingCost": "200:3",
+},
+{
+"cbc:ID": "3",
+"cbc:AccountingCost": "300:3",
+},
+]
+}
 }
 [% END %]
 <!--/qgoda-no-xgettext-->
@@ -274,9 +275,9 @@ Some elements have attributes:
 <!--qgoda-no-xgettext-->
 [% FILTER $Highlight "language-markup" "line-numbers" %]
 <ubl:Invoice>
-	<cac:LegalMonetaryTotal>
-		<cbc:PayableAmount currencyID="EUR">23.04</cbc:PayableAmount>
-	</cac:LegalMonetaryTotal>
+<cac:LegalMonetaryTotal>
+<cbc:PayableAmount currencyID="EUR">23.04</cbc:PayableAmount>
+</cac:LegalMonetaryTotal>
 </ubl:Invoice>
 [% END %]
 <!--/qgoda-no-xgettext-->
@@ -287,12 +288,12 @@ element, add an `@` and the attribute name:
 <!--qgoda-no-xgettext-->
 [% FILTER $Highlight "language-json" "line-numbers" %]
 {
-	"ubl:Invoice": {
-		"cac:LegalMonetaryTotal": {
-			"cbc:PayableAmount": "23.04"
-			"cbc:PayableAmount@currencyID": "EUR"
-		}
-	}
+"ubl:Invoice": {
+"cac:LegalMonetaryTotal": {
+"cbc:PayableAmount": "23.04"
+"cbc:PayableAmount@currencyID": "EUR"
+}
+}
 }
 [% END %]
 <!--/qgoda-no-xgettext-->

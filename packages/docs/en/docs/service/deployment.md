@@ -1,4 +1,5 @@
 ---
+
 title: Deployment
 name: deployment
 section: service
@@ -48,8 +49,8 @@ nerdctl run --rm -p 3000:3000 --name e-invoice-eu gflohr/e-invoice-eu:latest
 The "slim" image differs from the full image in that it does not bundle
 LibreOffice. The slim image is sufficient for you, if:
 
-* you do not plan to create e-invoices from spreadsheet data, or
-* you always provide a PDF version for Factur-X/ZUGFeRD, and do not need to render the spreadsheet as a PDF
+- you do not plan to create e-invoices from spreadsheet data, or
+- you always provide a PDF version for Factur-X/ZUGFeRD, and do not need to render the spreadsheet as a PDF
 
 The corresponding commands are then:
 

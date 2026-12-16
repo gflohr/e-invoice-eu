@@ -1,4 +1,4 @@
-import { Invoice, Mapping } from '@e-invoice-eu/core';
+import type { Invoice, Mapping } from '@e-invoice-eu/core';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 vi.mock('../utils/render-spreadsheet', () => ({
@@ -7,8 +7,8 @@ vi.mock('../utils/render-spreadsheet', () => ({
 	),
 }));
 
-import { ExpandObject } from 'xmlbuilder2/lib/interfaces';
-import { InvoiceServiceOptions } from '../invoice/invoice.service';
+import type { ExpandObject } from 'xmlbuilder2/lib/interfaces';
+import type { InvoiceServiceOptions } from '../invoice/invoice.service';
 import { FormatUBLService } from './format-ubl.service';
 
 describe('UBL', () => {

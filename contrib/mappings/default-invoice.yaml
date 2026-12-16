@@ -1,7 +1,7 @@
 meta:
   sectionColumn:
     Invoice: L
-  empty: [ '[:empty:]' ]
+  empty: [ "[:empty:]" ]
 ubl:Invoice:
   cbc:ID: =O12
   cbc:IssueDate: =I6

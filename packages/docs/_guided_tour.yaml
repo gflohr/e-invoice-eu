@@ -2,43 +2,43 @@
 doc:
   sections:
     - [
-        'basics',
-        'general-mode-of-operation',
-        'supported-formats',
-        'ai-supported-documentation',
-        'disclaimer',
+        "basics",
+        "general-mode-of-operation",
+        "supported-formats",
+        "ai-supported-documentation",
+        "disclaimer",
       ]
     - [
-        'e-invoice-formats',
-        'hybrid-vs-xml',
-        'ubl',
-        'cii',
-        'factur-x-zugferd',
-        'country-specific-extensions',
+        "e-invoice-formats",
+        "hybrid-vs-xml",
+        "ubl",
+        "cii",
+        "factur-x-zugferd",
+        "country-specific-extensions",
       ]
     - [
-        'cli',
-        'installation',
-        'getting-help',
-        'command-invoice',
-        'command-transform',
-        'command-validate',
-        'command-format',
-        'command-schema',
+        "cli",
+        "installation",
+        "getting-help",
+        "command-invoice",
+        "command-transform",
+        "command-validate",
+        "command-format",
+        "command-schema",
       ]
     - [
-        'service',
-        'deployment',
-        'creating-invoices',
-        'other-endpoints',
-        'api-documentation',
+        "service",
+        "deployment",
+        "creating-invoices",
+        "other-endpoints",
+        "api-documentation",
       ]
-    - ['details', 'internal-format', 'mapping', 'validation', 'credit-notes']
+    - [ "details", "internal-format", "mapping", "validation", "credit-notes" ]
     - [
-        'other',
-        'e-invoice-eu-library',
-        'browser-example',
-        'business-terms',
-        'business-groups',
-        'faq',
+        "other",
+        "e-invoice-eu-library",
+        "browser-example",
+        "business-terms",
+        "business-groups",
+        "faq",
       ]

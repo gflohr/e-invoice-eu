@@ -1,5 +1,5 @@
-import { EInvoiceFormat } from './format.e-invoice-format.interface';
-import { FX_BASIC, FXProfile } from './format-cii.service';
+import type { EInvoiceFormat } from './format.e-invoice-format.interface';
+import { FX_BASIC, type FXProfile } from './format-cii.service';
 import { FormatFacturXService } from './format-factur-x.service';
 
 export class FormatFacturXBasicService

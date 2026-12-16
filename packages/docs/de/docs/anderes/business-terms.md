@@ -1,3 +1,3 @@
 ---
-main: /en/docs/other/business-terms.md
----
+
+## main: /en/docs/other/business-terms.md

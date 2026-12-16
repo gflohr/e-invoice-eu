@@ -1,12 +1,14 @@
 ---
+
 title: The Command "validate"
 name: command-validate
 section: cli
 description: >
-  If you have access to a validation server, you can validate the invoices you
-  create. You can pass an arbitrary number of invoice file for batch
-  processing.
+If you have access to a validation server, you can validate the invoices you
+create. You can pass an arbitrary number of invoice file for batch
+processing.
 ---
+
 <!--qgoda-no-xgettext-->
 [% USE q = Qgoda %]
 [% USE Highlight %]
@@ -27,7 +29,7 @@ is installed on your system.
 ### Java Runtime Enviroment (JRE)
 
 Many systems will have a Java Runtime Environment pre-installed. You can
-test that by typing `java -version` into a commandline terminal.  If there
+test that by typing `java -version` into a commandline terminal. If there
 is no command `java` or the reported version is less than 11, you have to
 install a Java Runtime Environment. In doubt, you can download the
 [OpenJDK](https://openjdk.org/) version which is available for all operating
@@ -118,7 +120,7 @@ If at least one invoice was valid, it terminates with a non-zero exit code.
 The command `validate` supports the following options:
 
 | Name          | Argument | Description                                                         |
-| ------------- | -------- | --------------------------------------------------------------------|
+| ------------- | -------- | ------------------------------------------------------------------- |
 | -u, --url     | `string` | the URL of the validation server, defaults to http://localhost:8080 |
 | -v, --verbose | `string` | write reports also for valid invoice documents                      |
 | -q, --quiet   | `string` | suppress all output                                                 |

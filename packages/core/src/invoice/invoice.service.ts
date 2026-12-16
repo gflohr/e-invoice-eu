@@ -1,10 +1,10 @@
-import Ajv2019, { ValidateFunction } from 'ajv/dist/2019';
-import { ExpandObject } from 'xmlbuilder2/lib/interfaces';
-import { EInvoiceFormat } from '../format/format.e-invoice-format.interface';
+import Ajv2019, { type ValidateFunction } from 'ajv/dist/2019';
+import type { ExpandObject } from 'xmlbuilder2/lib/interfaces';
+import type { EInvoiceFormat } from '../format/format.e-invoice-format.interface';
 import { FormatFactoryService } from '../format/format.factory.service';
-import { Logger } from '../logger.interface';
+import type { Logger } from '../logger.interface';
 import { ValidationService } from '../validation';
-import { Invoice } from './invoice.interface';
+import type { Invoice } from './invoice.interface';
 import { invoiceSchema } from './invoice.schema';
 
 /**

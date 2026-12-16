@@ -1,4 +1,5 @@
 ---
+
 name: repo-source-code-document
 description: Write TypeDoc comments and inline documentation for e-invoice-eu library source code in /packages/core/src/. Use when documenting classes, interfaces, and types. Covers interface documentation, function overloads, purity annotations, inline comment patterns, and terminology consistency.
 ---
@@ -114,7 +115,7 @@ async getMetadata(
  */
 // @__NO_SIDE_EFFECTS__
 export function stringify(input: unknown): string {
-  // ...
+	// ...
 }
 ```
 
@@ -131,34 +132,34 @@ export function stringify(input: unknown): string {
 Do not comment obvious code:
 
 ```typescript
-	// Calculate circumference of the circle.
-	const c = 2 * circle.r * Math.PI;
+// Calculate circumference of the circle.
+const c = 2 * circle.r * Math.PI;
 ```
 
-In general, it should *always* be obvious, what the code does. And that means
+In general, it should _always_ be obvious, what the code does. And that means
 that comments are rarely helpful. Rationale:
 
-* Comments occupy space and therefore obscure source code.
-* Comments tend to rot. They are not automatically updated, when the code changes.
+- Comments occupy space and therefore obscure source code.
+- Comments tend to rot. They are not automatically updated, when the code changes.
 
 ### Section Headers
 
 ```typescript
 function run(dataset, config) {
-  // Get input value from dataset
-  const input = dataset.value;
+	// Get input value from dataset
+	const input = dataset.value;
 
-  // If root type is valid, check nested types.
-  if (Array.isArray(input)) {
-    // Set typed to true and value to empty array.
-    dataset.typed = true;
-    dataset.value = [];
+	// If root type is valid, check nested types.
+	if (Array.isArray(input)) {
+		// Set typed to true and value to empty array.
+		dataset.typed = true;
+		dataset.value = [];
 
-    // Parse schema of each array item.
-    for (let key = 0; key < input.length; key++) {
-      // ...
-    }
-  }
+		// Parse schema of each array item.
+		for (let key = 0; key < input.length; key++) {
+			// ...
+		}
+	}
 }
 ```
 
@@ -175,12 +176,12 @@ function run(dataset, config) {
 ```typescript
 // If root type is valid, check nested types.
 if (input && typeof input === 'object') {
-  // ...
+	// ...
 }
 
 // Otherwise, add issue.
 else {
-  _ddIssue(this, 'type', dataset, config);
+	_ddIssue(this, 'type', dataset, config);
 }
 ```
 
@@ -196,7 +197,7 @@ else {
 // Hint: The issue is deliberately not constructed with the spread operator
 // for performance reasons
 const issue: BaseIssue<unknown> = {
-  /* ... */
+	/* ... */
 };
 ```
 
@@ -212,7 +213,7 @@ const issue: BaseIssue<unknown> = {
 ```typescript
 // TODO: Should we add "n" suffix to bigints?
 if (type === 'bigint') {
-  /* ... */
+	/* ... */
 }
 ```
 

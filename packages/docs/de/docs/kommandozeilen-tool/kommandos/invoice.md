@@ -1,3 +1,3 @@
 ---
-main: /en/docs/cli/commands/invoice.md
----
+
+## main: /en/docs/cli/commands/invoice.md

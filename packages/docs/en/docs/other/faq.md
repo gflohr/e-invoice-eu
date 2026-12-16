@@ -1,8 +1,10 @@
 ---
+
 title: FAQ
 name: faq
 section: other
 ---
+
 <!--qgoda-no-xgettext-->
 [% USE q = Qgoda %]
 [% USE Highlight %]
@@ -24,12 +26,12 @@ parameter `spreadsheet` (commandline option `--spreadsheet`) and a YAML or JSON 
 with the option `mapping` (commandline option `--mapping`).
 
 Then, you must decide whether you want to create a pure XML invoice format
-or the hybrid Factur-X/ZUGFeRD format. For Factur-X/ZUGFeRD you *always* need
+or the hybrid Factur-X/ZUGFeRD format. For Factur-X/ZUGFeRD you _always_ need
 a PDF because it is a PDF with the machine-readable invoice data embedded; for
 pure XML formats you only need a PDF if you want to embed an optional PDF
 version of the invoice into the XML document.
 
-If you have to provide a pdf, you have to options to do so:  If you already
+If you have to provide a pdf, you have to options to do so: If you already
 have a PDF version of the invoice, you can just pass it to the application
 with the parameter `pdf` respectively the commandline option `--pdf`. The
 other option is to generate the PDF from a spreadsheet file with
@@ -42,8 +44,8 @@ it is implied. For pure XML formats you can specify them with the parameter
 `pdf-description` or the commandline option `--pdf-description`.
 
 Finally, it is possible to attach more files for every supported format. For
-each of these attachments you *must* add the file with the parameter
-`attachment` or the commandline option `--attachment`. You *should* also
+each of these attachments you _must_ add the file with the parameter
+`attachment` or the commandline option `--attachment`. You _should_ also
 pass the attachmend id and description with `attachment-id`/`--attachment-id`
 and `attachment-description`/`--attachment-description`.
 
@@ -59,8 +61,8 @@ JSON schema should work for this:
 <!--qgoda-no-xgettext-->
 [% FILTER $Highlight "language-json" %]
 {
-	"type": "number",
-	"multipleOf": 0.01
+"type": "number",
+"multipleOf": 0.01
 }
 [% END %]
 <!--/qgoda-no-xgettext-->

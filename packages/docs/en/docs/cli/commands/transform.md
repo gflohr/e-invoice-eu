@@ -1,9 +1,11 @@
 ---
+
 title: The Command "transform"
 name: command-transform
 section: cli
 description: You can map spreadsheet data to the internal data format of E-Invoice-EU.
 ---
+
 <!--qgoda-no-xgettext-->
 [% USE q = Qgoda %]
 [% USE Highlight %]
@@ -20,9 +22,9 @@ Example:
 
 <!--qgoda-no-xgettext-->
 [% FILTER $Highlight "language-sh" %]
-e-invoice-eu transform --format=UBL \
-        --spreadsheet=contrib/templates/default-invoice.ods \
-        --mappingcontrib/mappings/default-invoice.yaml
+e-invoice-eu transform --format=UBL\
+--spreadsheet=contrib/templates/default-invoice.ods\
+--mappingcontrib/mappings/default-invoice.yaml
 [% END %]
 <!--/qgoda-no-xgettext-->
 

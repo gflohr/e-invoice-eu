@@ -1,3 +1,3 @@
 ---
-main: /en/docs/basics/general-mode-of-operation.md
----
+
+## main: /en/docs/basics/general-mode-of-operation.md
