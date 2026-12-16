@@ -2,12 +2,12 @@ name: Docker Publish (DockerHub)
 
 on:
   push:
-    branches: ['**']
-    tags: [ '@e-invoice-eu/server@[0-9]*.[0-9]*.[0-9]*' ]
+    branches: [ "**" ]
+    tags: [ "@e-invoice-eu/server@[0-9]*.[0-9]*.[0-9]*" ]
   workflow_dispatch:
     inputs:
       version:
-        description: 'Version tag to publish (e.g. 1.2.3)'
+        description: "Version tag to publish (e.g. 1.2.3)"
         required: false
         type: string
 
@@ -121,15 +121,15 @@ jobs:
       - name: Run Trivy vulnerability scanner
         uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # 0.36.0
         env:
-          TRIVY_SHOW_SUPPRESSED: 'true'
+          TRIVY_SHOW_SUPPRESSED: "true"
         with:
           version: latest
-          image-ref: '${{ env.IMAGE_NAME }}:latest'
-          format: 'table'
-          exit-code: '1'
-          vuln-type: 'os,library'
-          severity: 'CRITICAL,HIGH'
-          trivyignores: './.trivyignore'
+          image-ref: "${{ env.IMAGE_NAME }}:latest"
+          format: "table"
+          exit-code: "1"
+          vuln-type: "os,library"
+          severity: "CRITICAL,HIGH"
+          trivyignores: "./.trivyignore"
 
       - name: Rename .trivyignore
         run: mv ./.trivyignore ./.trivyignore.disabled
@@ -138,10 +138,10 @@ jobs:
         uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # 0.36.0
         with:
           version: latest
-          image-ref: '${{ env.IMAGE_NAME }}:latest'
-          format: 'json'
-          vuln-type: 'os,library'
-          severity: 'CRITICAL,HIGH'
+          image-ref: "${{ env.IMAGE_NAME }}:latest"
+          format: "json"
+          vuln-type: "os,library"
+          severity: "CRITICAL,HIGH"
           output: trivy-report.json
           skip-setup-trivy: true
 

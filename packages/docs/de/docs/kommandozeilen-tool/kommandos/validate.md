@@ -1,3 +1,3 @@
 ---
-main: /en/docs/cli/commands/validate.md
----
+
+## main: /en/docs/cli/commands/validate.md

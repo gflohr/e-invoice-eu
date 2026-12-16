@@ -4,8 +4,8 @@
  * Do not edit!
  */
 
-import { JSONSchemaType } from 'ajv';
-import { Mapping } from './mapping.interface';
+import type { JSONSchemaType } from 'ajv';
+import type { Mapping } from './mapping.interface';
 
 /**
  * This schema can be passed as an argument to the compile method of an

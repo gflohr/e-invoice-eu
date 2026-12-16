@@ -1,15 +1,15 @@
-import { Mapping } from '@e-invoice-eu/core';
-import {
+import type { Mapping } from '@e-invoice-eu/core';
+import type {
 	ADDITIONALSUPPORTINGDOCUMENTS,
 	AttachedDocumentMimeCode,
 	ValueAddedTaxPointDateCode,
 } from '@e-invoice-eu/core/invoice/invoice.interface';
-import { type JSONSchemaType } from 'ajv';
-import { Invoice } from '../invoice/invoice.interface';
+import type { JSONSchemaType } from 'ajv';
+import type { Invoice } from '../invoice/invoice.interface';
 import { invoiceSchema } from '../invoice/invoice.schema';
-import { InvoiceServiceOptions } from '../invoice/invoice.service';
+import type { InvoiceServiceOptions } from '../invoice/invoice.service';
 import { sortBySchema } from '../utils/sort-by-schema';
-import { EInvoiceFormat } from './format.e-invoice-format.interface';
+import type { EInvoiceFormat } from './format.e-invoice-format.interface';
 import { FormatCIIService } from './format-cii.service';
 import { FormatXMLService } from './format-xml.service';
 

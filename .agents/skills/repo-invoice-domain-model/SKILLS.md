@@ -1,12 +1,13 @@
 ---
+
 name: repo-invoice-domain-model
 description: >
-  Teaches AI agents about the e-invoice domain concepts used in e-invoice-eu,
-  including EN16931 business terms (BT), business rules (BR), CIUS concepts,
-  differences between UBL, CII, and Factur-X/ZUGFeRD, and the mapping of
-  spreadsheet/JSON data to invoice structures. Use for issue triage, code
-  review, type inference guidance, and answering questions about invoice
-  semantics.
+Teaches AI agents about the e-invoice domain concepts used in e-invoice-eu,
+including EN16931 business terms (BT), business rules (BR), CIUS concepts,
+differences between UBL, CII, and Factur-X/ZUGFeRD, and the mapping of
+spreadsheet/JSON data to invoice structures. Use for issue triage, code
+review, type inference guidance, and answering questions about invoice
+semantics.
 ---
 
 # E-Invoice Domain Model
@@ -59,7 +60,7 @@ RO e-Factura system. The format CIUS-RO-UBL sets its customization ID.
 - UBL documents are almost 1:1 with JSON input.
 - CII documents are produced by transformer (`format-cii.service.ts`) from UBL:
   - Some elements in CII do not exist in UBL and are **currently unsupported**.
-- Factur-X/ZUGFeRD PDFs embed CII XML.  
+- Factur-X/ZUGFeRD PDFs embed CII XML.
   - Optional PDF generation from spreadsheet via LibreOffice if no PDF is supplied.
 
 ## Identifiers and Terminology in Code

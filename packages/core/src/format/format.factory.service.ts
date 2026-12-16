@@ -1,5 +1,5 @@
-import { Logger } from '../logger.interface';
-import { EInvoiceFormat } from './format.e-invoice-format.interface';
+import type { Logger } from '../logger.interface';
+import type { EInvoiceFormat } from './format.e-invoice-format.interface';
 import { FormatCIIService } from './format-cii.service';
 import { FormatCIUSROUBLService } from './format-cius-ro-ubl.service';
 import { FormatFacturXBasicService } from './format-factur-x-basic.service';

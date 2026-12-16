@@ -1,8 +1,8 @@
-import { Invoice } from '@e-invoice-eu/core';
+import type { Invoice } from '@e-invoice-eu/core';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
-import { ExpandObject } from 'xmlbuilder2/lib/interfaces';
-import { InvoiceServiceOptions } from '../invoice/invoice.service';
-import { Logger } from '../logger.interface';
+import type { ExpandObject } from 'xmlbuilder2/lib/interfaces';
+import type { InvoiceServiceOptions } from '../invoice/invoice.service';
+import type { Logger } from '../logger.interface';
 import {
 	FormatCIIService,
 	FX_EN16931,

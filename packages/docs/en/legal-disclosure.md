@@ -1,4 +1,5 @@
 ---
+
 title: Legal Disclosure
 name: legal-disclosure
 view: docs.html

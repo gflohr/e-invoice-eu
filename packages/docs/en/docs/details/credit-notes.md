@@ -1,9 +1,11 @@
 ---
+
 title: Credit Notes
 name: credit-notes
 section: details
 description: Credit notes and corrected invoices are reversed invoices with a different document type code. Otherwise, there is nothing special about them.
 ---
+
 <!--qgoda-no-xgettext-->
 [% USE q = Qgoda %]
 <!--/qgoda-no-xgettext-->

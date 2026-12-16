@@ -1,4 +1,5 @@
 ---
+
 title: Hybrid vs XML
 name: hybrid-vs-xml
 section: e-invoice-formats

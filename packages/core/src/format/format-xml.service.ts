@@ -1,10 +1,10 @@
 import { create } from 'xmlbuilder2';
 
-import { ExpandObject } from 'xmlbuilder2/lib/interfaces';
-import { InvoiceServiceOptions } from '../invoice/invoice.service';
-import { Logger } from '../logger.interface';
+import type { ExpandObject } from 'xmlbuilder2/lib/interfaces';
+import type { InvoiceServiceOptions } from '../invoice/invoice.service';
+import type { Logger } from '../logger.interface';
 import { renderSpreadsheet } from '../utils/render-spreadsheet';
-import { EInvoiceMIMEType } from './format.factory.service';
+import type { EInvoiceMIMEType } from './format.factory.service';
 
 export class FormatXMLService {
 	constructor(private readonly logger: Logger) {}

@@ -1,3 +1,3 @@
 ---
-main: /en/docs/other/e-invoice-eu-library.md
----
+
+## main: /en/docs/other/e-invoice-eu-library.md

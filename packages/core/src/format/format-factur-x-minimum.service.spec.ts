@@ -1,6 +1,6 @@
 import { beforeEach, describe, expect, it } from 'vitest';
 
-import { Logger } from '../logger.interface';
+import type { Logger } from '../logger.interface';
 import { FX_MINIMUM } from './format-cii.service';
 import { FormatFacturXMinimumService } from './format-factur-x-minimum.service';
 

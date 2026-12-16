@@ -1,3 +1,3 @@
 ---
-main: /en/docs/details/credit-notes.md
----
+
+## main: /en/docs/details/credit-notes.md

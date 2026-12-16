@@ -1,3 +1,3 @@
 ---
-main: /en/docs/cli/getting-help.md
----
+
+## main: /en/docs/cli/getting-help.md

@@ -1,8 +1,8 @@
-import { JSONSchemaType } from 'ajv';
-import { Invoice } from '../invoice/invoice.interface';
-import { InvoiceServiceOptions } from '../invoice/invoice.service';
-import { Mapping } from '../mapping/mapping.interface';
-import { EInvoiceMIMEType } from './format.factory.service';
+import type { JSONSchemaType } from 'ajv';
+import type { Invoice } from '../invoice/invoice.interface';
+import type { InvoiceServiceOptions } from '../invoice/invoice.service';
+import type { Mapping } from '../mapping/mapping.interface';
+import type { EInvoiceMIMEType } from './format.factory.service';
 
 /**
  * Interface representing an e-invoice format generation service.

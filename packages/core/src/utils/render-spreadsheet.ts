@@ -4,7 +4,7 @@ import * as path from 'path';
 import * as tmp from 'tmp-promise';
 import * as url from 'url';
 
-import { Logger } from '../logger.interface';
+import type { Logger } from '../logger.interface';
 
 export const renderSpreadsheet = async (
 	filename: string,

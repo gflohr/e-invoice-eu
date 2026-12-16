@@ -1,7 +1,7 @@
 track-dependencies: false
 title: E-Invoice-EU
 url: https://gflohr.github.io/e-invoice-eu/
-linguas: [en, de]
+linguas: [ en, de ]
 exclude:
   - /node_modules
   - /package.json
@@ -18,8 +18,8 @@ paths:
   site: _site/e-invoice-eu
 exclude-watch:
   - /assets
-  - '!/_timestamp.json'
-  - '!/_guidoed_tour.yaml'
+  - "!/_timestamp.json"
+  - "!/_guidoed_tour.yaml"
 helpers:
   webpack: npm run start
 permalink: /e-invoice-eu{significant-path}
@@ -36,7 +36,7 @@ post-build:
 defaults:
   - files:
       - /*/**
-      - '!/en/'
+      - "!/en/"
     values:
       translate:
         - title
@@ -59,7 +59,7 @@ defaults:
       type: doc
       tour: doc
       view: docs.html
-  - files: [index.md, index.html]
+  - files: [ index.md, index.html ]
     values:
       type: page
       priority: -999
@@ -67,7 +67,7 @@ defaults:
     values:
       priority: -1000
 taxonomies:
-  'doc-section': ~
+  "doc-section": ~
   name: ~
 processors:
   chains:
@@ -90,8 +90,8 @@ po:
     - /_includes/**
   tt2:
     - /_views/**
-    - '!/_views/raw'
-    - '!/_views/functions/**'
+    - "!/_views/raw"
+    - "!/_views/functions/**"
   reload: 1
 analyzers:
   - GuidedTour
@@ -111,5 +111,5 @@ private:
     phone: +359 884 52974
     responsible: Guido Flohr
   copyCode:
-    data-prismjs-copy: 'Copy code'
-    data-primsjs-copy-success: 'Copied'
+    data-prismjs-copy: "Copy code"
+    data-primsjs-copy-success: "Copied"

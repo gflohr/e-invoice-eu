@@ -1,12 +1,12 @@
 import {
-	Invoice as CoreInvoice,
+	type Invoice as CoreInvoice,
 	InvoiceService,
-	InvoiceServiceOptions,
-	Mapping,
+	type InvoiceServiceOptions,
+	type Mapping,
 	MappingService,
 } from '@e-invoice-eu/core';
 import { Textdomain } from '@esgettext/runtime';
-import { type ErrorObject } from 'ajv';
+import type { ErrorObject } from 'ajv';
 import { accessSync, statSync } from 'fs';
 import * as fs from 'fs/promises';
 import * as yaml from 'js-yaml';
@@ -15,8 +15,8 @@ import * as os from 'os';
 import * as path from 'path';
 import type { Arguments, Argv, InferredOptionTypes } from 'yargs';
 
-import { Command } from '../command';
-import { coerceOptions, OptSpec } from '../optspec';
+import type { Command } from '../command';
+import { coerceOptions, type OptSpec } from '../optspec';
 import { Package } from '../package';
 import { safeStdoutBufferWrite, safeStdoutWrite } from '../safe-stdout-write';
 

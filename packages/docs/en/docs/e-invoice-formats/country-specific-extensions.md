@@ -1,4 +1,5 @@
 ---
+
 title: Extensions
 name: country-specific-extensions
 section: e-invoice-formats
