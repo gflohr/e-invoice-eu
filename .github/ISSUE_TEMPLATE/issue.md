@@ -1,4 +1,5 @@
 ---
+
 name: Bug report or feature request
 about: Report a single problem or request a feature
 title: ''
@@ -23,9 +24,11 @@ elaborate then.
 -->
 
 ### What happened?
+
 <!-- A plain, 1-2 sentence description of what failed or what you need. -->
 
 ### Minimal reproduction
+
 <!-- 
 Provide the raw JSON payload, XML snippet, or code snippet causing the issue,
 or describe the issue in any other way that a human can understand.

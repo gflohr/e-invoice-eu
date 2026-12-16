@@ -1,4 +1,4 @@
-import { ExpandObject } from 'xmlbuilder2/lib/interfaces';
+import type { ExpandObject } from 'xmlbuilder2/lib/interfaces';
 
 /**
  * Clean-up an object recursively. Walks up the path, and deletes all empty

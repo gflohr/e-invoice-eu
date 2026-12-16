@@ -7,7 +7,7 @@ import '@valibot/i18n/de';
 import type { Arguments, Argv } from 'yargs';
 import yargs from 'yargs';
 
-import { Command } from './command';
+import type { Command } from './command';
 import { Format } from './commands/format';
 import { Invoice } from './commands/invoice';
 import { Schema } from './commands/schema';

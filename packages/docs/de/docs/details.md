@@ -1,3 +1,3 @@
 ---
-main: /en/docs/details.md
----
+
+## main: /en/docs/details.md

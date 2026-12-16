@@ -1,12 +1,15 @@
 ---
+
 title: Creating Invoices
 name: creating-invoices
 section: service
 description: You can create e-invoices either from spreadsheet data or directly from JSON.
 styles:
-  - /site/css/modal-image-popup.css
-scripts:
-  - /site/js/modal-image-popup.js
+
+- /site/css/modal-image-popup.css
+  scripts:
+- /site/js/modal-image-popup.js
+
 ---
 
 <!--qgoda-no-xgettext-->
@@ -78,16 +81,16 @@ like this:
 
 [curl]
 [% FILTER $Highlight "language-sh" %]
-curl -X POST http://localhost:3000/api/invoice/create/UBL \
- -F spreadsheet=@contrib/templates/default-invoice.ods \
- -F mapping=@contrib/mappings/default-invoice.yaml
+curl -X POST http://localhost:3000/api/invoice/create/UBL\
+-F spreadsheet=@contrib/templates/default-invoice.ods\
+-F mapping=@contrib/mappings/default-invoice.yaml
 [% END %]
 
 [httpie]
 [% FILTER $Highlight "language-sh" %]
-http --form POST http://localhost:3000/api/invoice/create/UBL \
- spreadsheet@contrib/templates/default-invoice.ods \
- mapping@contrib/mappings/default-invoice.yaml
+http --form POST http://localhost:3000/api/invoice/create/UBL\
+spreadsheet@contrib/templates/default-invoice.ods\
+mapping@contrib/mappings/default-invoice.yaml
 [% END %]
 
 [% END %]
@@ -115,37 +118,37 @@ example creates a Factur-X Extended invoice with three attachments:
 
 [curl]
 [% FILTER $Highlight "language-sh" %]
-curl -X POST \
- http://localhost:3000/api/invoice/create/UBL \
- -F lang=de \
- -F spreadsheet=@contrib/templates/default-invoice.ods \
- -F mapping=@contrib/mappings/default-invoice.yaml \
- -F embedPDF=1 \
- -F pdf=@invoice.pdf \
- -F pdfID=1234567890 \
- -F pdfDescription="Invoice as PDF." \
- -F "attachment=@time-sheet.ods;type=application/vnd.oasis.opendocument.spreadsheet" \
- -F "attachmentID=abc-123-xyz" \
- -F attachmentDescription="Detailed description of hours spent." \
- -F attachment=@payment-terms.pdf \
- -F attachmentDescription="Our payment terms"
+curl -X POST\
+http://localhost:3000/api/invoice/create/UBL\
+-F lang=de\
+-F spreadsheet=@contrib/templates/default-invoice.ods\
+-F mapping=@contrib/mappings/default-invoice.yaml\
+-F embedPDF=1\
+-F pdf=@invoice.pdf\
+-F pdfID=1234567890\
+-F pdfDescription="Invoice as PDF."\
+-F "attachment=@time-sheet.ods;type=application/vnd.oasis.opendocument.spreadsheet"\
+-F "attachmentID=abc-123-xyz"\
+-F attachmentDescription="Detailed description of hours spent."\
+-F attachment=@payment-terms.pdf\
+-F attachmentDescription="Our payment terms"
 [% END %]
 
 [httpie]
 [% FILTER $Highlight "language-sh" %]
-http --form POST http://localhost:3000/api/invoice/create/UBL \
- lang=de \
- spreadsheet@contrib/templates/default-invoice.ods \
- mapping@contrib/mappings/default-invoice.yaml \
- embedPDF=1 \
- pdf@invoice.pdf \
- pdfID=1234567890 \
- pdfDescription="Invoice as PDF." \
- attachment@time-sheet.ods\;type=application/vnd.oasis.opendocument.spreadsheet \
- attachmentID=abc-123-xyz \
- attachmentDescription="Detailed description of hours spent." \
- attachment@payment-terms.pdf \
- attachmentDescription="Our payment terms"
+http --form POST http://localhost:3000/api/invoice/create/UBL\
+lang=de\
+spreadsheet@contrib/templates/default-invoice.ods\
+mapping@contrib/mappings/default-invoice.yaml\
+embedPDF=1\
+pdf@invoice.pdf\
+pdfID=1234567890\
+pdfDescription="Invoice as PDF."\
+attachment@time-sheet.ods\;type=application/vnd.oasis.opendocument.spreadsheet\
+attachmentID=abc-123-xyz\
+attachmentDescription="Detailed description of hours spent."\
+attachment@payment-terms.pdf\
+attachmentDescription="Our payment terms"
 [% END %]
 
 [% END %]
@@ -220,18 +223,18 @@ is binary and you want to redirect it to a file.
 
 [curl]
 [% FILTER $Highlight "language-sh" %]
-curl -X POST http://localhost:3000/api/invoice/create/Factur-X-Extended \
- -F spreadsheet=@contrib/templates/default-invoice.ods \
- -F mapping=@contrib/mappings/default-invoice.yaml \
- --output e-invoice.pdf
+curl -X POST http://localhost:3000/api/invoice/create/Factur-X-Extended\
+-F spreadsheet=@contrib/templates/default-invoice.ods\
+-F mapping=@contrib/mappings/default-invoice.yaml\
+--output e-invoice.pdf
 [% END %]
 
 [httpie]
 [% FILTER $Highlight "language-sh" %]
-http --form POST http://localhost:3000/api/invoice/create/Factur-X-Extended \
- spreadsheet@contrib/templates/default-invoice.ods \
- mapping@contrib/mappings/default-invoice.yaml \
- --output e-invoice.pdf
+http --form POST http://localhost:3000/api/invoice/create/Factur-X-Extended\
+spreadsheet@contrib/templates/default-invoice.ods\
+mapping@contrib/mappings/default-invoice.yaml\
+--output e-invoice.pdf
 [% END %]
 
 [% END %]
@@ -285,14 +288,14 @@ Example:
 
 [curl]
 [% FILTER $Highlight "language-sh" %]
-curl -X POST http://localhost:3000/api/invoice/create/UBL \
- -F invoice=@contrib/data/default-invoice.json
+curl -X POST http://localhost:3000/api/invoice/create/UBL\
+-F invoice=@contrib/data/default-invoice.json
 [% END %]
 
 [httpie]
 [% FILTER $Highlight "language-sh" %]
-http --form POST http://localhost:3000/api/invoice/create/UBL \
- invoice@contrib/data/default-invoice.json
+http --form POST http://localhost:3000/api/invoice/create/UBL\
+invoice@contrib/data/default-invoice.json
 [% END %]
 
 [% END %]
@@ -321,16 +324,16 @@ Example:
 
 [curl]
 [% FILTER $Highlight "language-sh" %]
-curl -X POST http://localhost:3000/api/mapping/transform/UBL \
- -F spreadsheet=@contrib/templates/default-invoice.ods \
- -F mapping=@contrib/mappings/default-invoice.yaml
+curl -X POST http://localhost:3000/api/mapping/transform/UBL\
+-F spreadsheet=@contrib/templates/default-invoice.ods\
+-F mapping=@contrib/mappings/default-invoice.yaml
 [% END %]
 
 [httpie]
 [% FILTER $Highlight "language-sh" %]
-http --form POST http://localhost:3000/api/mapping/transform/UBL \
- spreadsheet@contrib/templates/default-invoice.ods \
- mapping@contrib/mappings/default-invoice.yaml
+http --form POST http://localhost:3000/api/mapping/transform/UBL\
+spreadsheet@contrib/templates/default-invoice.ods\
+mapping@contrib/mappings/default-invoice.yaml
 [% END %]
 
 [% END %]

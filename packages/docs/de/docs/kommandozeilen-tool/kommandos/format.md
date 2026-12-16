@@ -1,3 +1,3 @@
 ---
-main: /en/docs/cli/commands/format.md
----
+
+## main: /en/docs/cli/commands/format.md

@@ -5,11 +5,11 @@
 // the internal invoice format of `e-invoice-eu`.
 
 import * as XLSX from '@e965/xlsx';
-import { JSONSchemaType } from 'ajv';
+import type { JSONSchemaType } from 'ajv';
 import { XMLParser } from 'fast-xml-parser';
 import * as fs from 'fs';
 import * as path from 'path';
-import { ExpandObject } from 'xmlbuilder2/lib/interfaces.js';
+import type { ExpandObject } from 'xmlbuilder2/lib/interfaces.js';
 
 // Data types:
 // - Amount: number >= zero, max. 2 decimal digits (EN 16931 §6.5.2).

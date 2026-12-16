@@ -4,8 +4,8 @@
  * Do not edit!
  */
 
-import { JSONSchemaType } from 'ajv';
-import { Invoice } from './invoice.interface';
+import type { JSONSchemaType } from 'ajv';
+import type { Invoice } from './invoice.interface';
 
 /**
  * This schema can be passed as an argument to the compile method of an

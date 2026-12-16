@@ -1,3 +1,3 @@
 ---
-main: /en/docs/e-invoice-formats/country-specific-extensions.md
----
+
+## main: /en/docs/e-invoice-formats/country-specific-extensions.md

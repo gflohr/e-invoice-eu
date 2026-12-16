@@ -1,13 +1,17 @@
 ---
+
 title: The Command "invoice"
 name: command-invoice
 section: cli
 description: The command <code>invoice</code> is used for creating e-invoices from either spreadsheet data or JSON.
 styles:
-  - /site/css/modal-image-popup.css
-scripts:
-  - /site/js/modal-image-popup.js
+
+- /site/css/modal-image-popup.css
+  scripts:
+- /site/js/modal-image-popup.js
+
 ---
+
 <!--qgoda-no-xgettext-->
 [% USE q = Qgoda %]
 [% USE Highlight %]
@@ -69,9 +73,9 @@ like this:
 
 <!--qgoda-no-xgettext-->
 [% FILTER $Highlight "language-sh" %]
-e-invoice-eu invoice --format=UBL \
-        --spreadsheet=contrib/templates/default-invoice.ods \
-        --mapping=contrib/mappings/default-invoice.yaml
+e-invoice-eu invoice --format=UBL\
+--spreadsheet=contrib/templates/default-invoice.ods\
+--mapping=contrib/mappings/default-invoice.yaml
 [% END %]
 <!--/qgoda-no-xgettext-->
 
@@ -91,19 +95,19 @@ example creates a Factur-X Extended invoice with three attachments:
 <!--qgoda-no-xgettext-->
 [% FILTER $Highlight "language-sh" %]
 e-invoice-eu invoice --format=UBL
-        --lang=de \
-        --spreadsheet=contrib/templates/default-invoice.ods \
-        --mapping=@contrib/mappings/default-invoice.yaml \
-        --embedPDF \
-        --pdf=@invoice.pdf \
-        --pdf-id=1234567890 \
-        --pdf-description="Invoice as PDF." \
-        --attachment=time-sheet.ods \
-				--attachment-mimetype=application/vnd.oasis.opendocument.spreadsheet \
-        --attachment-d=abc-123-xyz \
-        --attachment-description="Detailed description of hours spent." \
-        --attachment=payment-terms.pdf \
-        --attachment-description="Our payment terms."
+--lang=de\
+--spreadsheet=contrib/templates/default-invoice.ods\
+--mapping=@contrib/mappings/default-invoice.yaml\
+--embedPDF\
+--pdf=@invoice.pdf\
+--pdf-id=1234567890\
+--pdf-description="Invoice as PDF."\
+--attachment=time-sheet.ods\
+--attachment-mimetype=application/vnd.oasis.opendocument.spreadsheet\
+--attachment-d=abc-123-xyz\
+--attachment-description="Detailed description of hours spent."\
+--attachment=payment-terms.pdf\
+--attachment-description="Our payment terms."
 [% END %]
 <!--/qgoda-no-xgettext-->
 
@@ -167,10 +171,10 @@ is binary and you want to redirect it to a file or use the option `--output`.
 
 <!--qgoda-no-xgettext-->
 [% FILTER $Highlight "language-sh" %]
-e-invoice-eu invoice --format=Factur-X-Extended \
- --spreadsheet=contrib/templates/default-invoice.ods \
- --mapping=@contrib/mappings/default-invoice.yaml \
- --output e-invoice.pdf
+e-invoice-eu invoice --format=Factur-X-Extended\
+--spreadsheet=contrib/templates/default-invoice.ods\
+--mapping=@contrib/mappings/default-invoice.yaml\
+--output e-invoice.pdf
 [% END %]
 <!--/qgoda-no-xgettext-->
 

@@ -1,9 +1,9 @@
 import { FormatFactoryService } from '@e-invoice-eu/core';
 import { Textdomain } from '@esgettext/runtime';
-import { Arguments, Argv, InferredOptionTypes } from 'yargs';
+import type { Arguments, Argv, InferredOptionTypes } from 'yargs';
 
-import { Command } from '../command';
-import { coerceOptions, OptSpec } from '../optspec';
+import type { Command } from '../command';
+import { coerceOptions, type OptSpec } from '../optspec';
 import { Package } from '../package';
 
 const gtx = Textdomain.getInstance('e-invoice-eu-cli');

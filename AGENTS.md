@@ -6,12 +6,12 @@ formats (Excel, LibreOffice Calc, ...) or JSON.
 
 ## Monorepo Layout
 
-| Directory                  | Purpose                                         |
-| -------------------------- | ----------------------------------------------- |
-| `packages/core/`           | The core functionality                          |
-| `packages/docs/`           | Documentation including TypeDoc                 |
-| `apps/cli/`                | The command-line interface                       |
-| `apps/server/`             | The REST API built on NestJS                    |
+| Directory        | Purpose                         |
+| ---------------- | ------------------------------- |
+| `packages/core/` | The core functionality          |
+| `packages/docs/` | Documentation including TypeDoc |
+| `apps/cli/`      | The command-line interface      |
+| `apps/server/`   | The REST API built on NestJS    |
 
 ## Essential Commands
 
@@ -54,15 +54,15 @@ invoice in CII format, UBL is not allowed.
 
 Factur-X/ZUGFeRD come in 6 different flavours, called conformance levels:
 
-* MINIMUM - a minimal e-invoice, not a valid invoice document in the EU
-* BASIC_WL - a basic e-invoice but without line items (WL = without lines)
-* BASIC - like BASIC_WL but with line items
-* EN16931 - previously called COMFORT, with more semantic elements than BASIC
-* EXTENDED - the maximum allowed set of semantic elements
-* XRECHNUNG - allowing all elements from CII and specific to B2G in Germany
+- MINIMUM - a minimal e-invoice, not a valid invoice document in the EU
+- BASIC_WL - a basic e-invoice but without line items (WL = without lines)
+- BASIC - like BASIC_WL but with line items
+- EN16931 - previously called COMFORT, with more semantic elements than BASIC
+- EXTENDED - the maximum allowed set of semantic elements
+- XRECHNUNG - allowing all elements from CII and specific to B2G in Germany
 
 XRECHNUNG is a prominent example of a Core Invoice Usage Specification. A CIUS
-defines country-specific business rules. As a consequence, the EN16931 is 
+defines country-specific business rules. As a consequence, the EN16931 is
 often considered not a EU-wide standard, because every member country
 can define its own rules. This causes massive problems in practice.
 
@@ -73,13 +73,13 @@ Invoice line net amount (BT-131)". This is how CIUSs are defined by the
 member countries.
 
 Many elements allow only a fixed set of values. These are usually defined
-as *code lists* that refer to external standards like ISO, ISO/IEC,
+as _code lists_ that refer to external standards like ISO, ISO/IEC,
 UNTDID, CEF, or UN/ECE recommendations.
 
 Validators for electronic invoices are currently all written in Java, and
 contain the UBL and CII structure in XSL stylesheets. The business rules are
-encoded into Schematron rules.  The e-invoice-eu software only checks that the
-input data conforms to UBL. 
+encoded into Schematron rules. The e-invoice-eu software only checks that the
+input data conforms to UBL.
 
 The library can be used in two ways. You can define a mapping YAML file
 that transforms a spreadsheet into a JSON file that is then transformed into
@@ -161,10 +161,10 @@ All output formats have a canonical form. For usability reasons, a lot of
 aliases exist. These aliases may be used, wherever the format name has to be
 passed as a string (library, REST API, command-line interface).
 
-* Format names are case-insensitive
-* "COMFORT" can be used instead of "EN16931"
-* "BASIC-WL" can be used instead of "BASIC WL"
-* "ZUGFeRD" can be used instead of "Factur-X"
+- Format names are case-insensitive
+- "COMFORT" can be used instead of "EN16931"
+- "BASIC-WL" can be used instead of "BASIC WL"
+- "ZUGFeRD" can be used instead of "Factur-X"
 
 Example: "ZUGFeRD-Comfort" is an alias for the canonical name "Factur-X-EN16931".
 
@@ -224,8 +224,8 @@ every push with GitHub actions. Releases are also published to DockerHub.
 
 The GitHub Action produces two images:
 
-* e-invoice-eu — includes the NestJS service and LibreOffice (use this if automatic PDF generation from spreadsheets is needed).
-* e-invoice-eu:slim — excludes LibreOffice (use this if PDF generation is done externally).
+- e-invoice-eu — includes the NestJS service and LibreOffice (use this if automatic PDF generation from spreadsheets is needed).
+- e-invoice-eu:slim — excludes LibreOffice (use this if PDF generation is done externally).
 
 ## Issue Guidelines
 

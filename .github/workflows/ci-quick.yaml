@@ -3,7 +3,7 @@ name: CI - Push Test Suite
 on:
   push:
     branches:
-      - '**'
+      - "**"
 
 jobs:
   test:
@@ -12,8 +12,8 @@ jobs:
 
     strategy:
       matrix:
-        os: [ubuntu-latest, macos-latest, windows-latest]
-        node-version: [24]
+        os: [ ubuntu-latest, macos-latest, windows-latest ]
+        node-version: [ 24 ]
 
     steps:
       - name: Checkout code

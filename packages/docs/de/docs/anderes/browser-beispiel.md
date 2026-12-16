@@ -1,3 +1,3 @@
 ---
-main: /en/docs/other/browser-example.md
----
+
+## main: /en/docs/other/browser-example.md

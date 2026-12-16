@@ -5,12 +5,12 @@
 ### Patch Changes
 
 - a16a552: Install only LibreOffice Calc and Writer.
-  
+
   This assumes that other document types are never used as the basis for
   invoices. Therefore, the change is considered okay for a patch version
   bump only.
 - 179ab33: Upgrade all dependencies to latest.
-  
+
   Exceptions TypeScript (because of NestJS) and minimatch (because of TypeDoc).
 - Updated dependencies [5ca6ad6]
 - Updated dependencies [844411e]
@@ -46,7 +46,7 @@
 ### Patch Changes
 
 - 5077836: Upgrade all dependencies to latest.
-  
+
   Exception: TypeScript. TypeScript 7 is still incomptabile with NestJS.
 - Updated dependencies [443dfaa]
 - Updated dependencies [5077836]
@@ -57,7 +57,7 @@
 ### Patch Changes
 
 - 4dbbbfd: Upgrade all dependencies to latest.
-  
+
   Exceptions: TypeScript because of NodeJS and pnpm because of pipeline
   failures for Windows.
 - Updated dependencies [4dbbbfd]
@@ -69,7 +69,7 @@
 ### Patch Changes
 
 - 1892ba9: Do not upgrade alpine packages to latest.
-  
+
   It may cause deadlocks in the pipeline.
 - @e-invoice-eu/core@3.3.3
 
@@ -91,7 +91,7 @@
 
 - a9aa0e4: escape at-sign in branch trigger
 - 3c6eefa: upgrade all dependencies to latest
-  
+
   Exception: TypeScript because of NestJS.
 - Updated dependencies [a9aa0e4]
 - Updated dependencies [3c6eefa]
@@ -102,7 +102,7 @@
 ### Minor Changes
 
 - 77fffdf: Map creditor reference ID correctly.
-  
+
   A supplier or payee party ID with `@schemeID=SEPA` is now mapped to the CII
   creditor reference ID (BT-90). The payee party ID has precedence over the
   supplier party ID. If multiple conflicting supplier party `@schemeID=SEPA` are
@@ -119,7 +119,7 @@
 
 - 7c0cb64: Update Docker base image to node:26-alpine.
 - 8074c15: Upgrade all dependencies.
-  
+
   Exception: TypeScript. NestJS still does not work with TypeScript 7.
   Upgrading the TypeScript versions in the other workspaces fails, see
   https://github.com/nestjs/nest-cli/issues/3549.

@@ -1,6 +1,6 @@
-import { ErrorObject, ValidateFunction, ValidationError } from 'ajv';
+import { type ErrorObject, type ValidateFunction, ValidationError } from 'ajv';
 import { beforeEach, describe, expect, it, type Mock, vi } from 'vitest';
-import { Logger } from '../logger.interface';
+import type { Logger } from '../logger.interface';
 import { ValidationService } from './validation.service';
 
 describe('ValidationService', () => {

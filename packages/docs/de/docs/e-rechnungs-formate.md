@@ -1,3 +1,3 @@
 ---
-main: /en/docs/e-invoice-formats.md
----
+
+## main: /en/docs/e-invoice-formats.md
