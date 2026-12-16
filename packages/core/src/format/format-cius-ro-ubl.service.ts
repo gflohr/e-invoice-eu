@@ -1,4 +1,4 @@
-import { EInvoiceFormat } from './format.e-invoice-format.interface';
+import type { EInvoiceFormat } from './format.e-invoice-format.interface';
 import { FormatUBLService } from './format-ubl.service';
 
 export class FormatCIUSROUBLService
