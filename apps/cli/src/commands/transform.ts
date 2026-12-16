@@ -1,11 +1,11 @@
-import { Mapping, MappingService } from '@e-invoice-eu/core';
+import { type Mapping, MappingService } from '@e-invoice-eu/core';
 import { Textdomain } from '@esgettext/runtime';
 import * as fs from 'fs/promises';
 import * as yaml from 'js-yaml';
 import type { Arguments, Argv, InferredOptionTypes } from 'yargs';
 
-import { Command } from '../command';
-import { coerceOptions, OptSpec } from '../optspec';
+import type { Command } from '../command';
+import { coerceOptions, type OptSpec } from '../optspec';
 import { Package } from '../package';
 import { safeStdoutWrite } from '../safe-stdout-write';
 

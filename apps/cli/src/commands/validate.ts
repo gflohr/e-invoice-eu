@@ -3,8 +3,8 @@ import chalk from 'chalk';
 import * as fs from 'fs/promises';
 import type { Arguments, Argv, InferredOptionTypes } from 'yargs';
 
-import { Command } from '../command';
-import { coerceOptions, OptSpec } from '../optspec';
+import type { Command } from '../command';
+import { coerceOptions, type OptSpec } from '../optspec';
 import { Package } from '../package';
 
 const gtx = Textdomain.getInstance('e-invoice-eu-cli');

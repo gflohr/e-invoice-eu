@@ -1,5 +1,5 @@
 import { Textdomain } from '@esgettext/runtime';
-import { Arguments, Options } from 'yargs';
+import type { Arguments, Options } from 'yargs';
 
 import { Package } from './package';
 
