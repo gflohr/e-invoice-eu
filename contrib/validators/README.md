@@ -97,7 +97,7 @@ Now you can run the validator like this:
 
 <!--qgoda-no-xgettext-->
 [% FILTER $Highlight "language-shell" %]
-node contrib/validators/kosit/validate.mjs invoice.pdf
+node contrib/validators/kosit/validate.mjs invoice.xml
 [% END %]
 <!--/qgoda-no-xgettext-->
 
@@ -129,12 +129,12 @@ Alternatively, you can also use `curl` or `httpie`:
 [% FILTER $CodeGroup %]
 [curl]
 [% FILTER $Highlight "language-shell" %]
-$ curl POST -d @./invoice.xml http://localhost:8080/
+$ curl -X POST --data-binary @./invoice.xml http://localhost:8080/
 [% END %]
 
 [httpie]
 [% FILTER $Highlight "language-shell" %]
-$ http POST -d @./invoice.xml http://localhost:8080/
+$ http POST @./invoice.xml http://localhost:8080/
 [% END %]
 [% END %]
 <!--/qgoda-no-xgettext-->
