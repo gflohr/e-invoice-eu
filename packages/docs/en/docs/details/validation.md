@@ -101,7 +101,7 @@ documentation](https://docs.peppol.eu/poacc/billing/3.0/).
 
 ## Why is No Validation Built In E-Invoice-EU?
 
-All known validators are written in Java and they only cover a certain subset
+Most known validators are written in Java and they only cover a certain subset
 of different formats. The only exception is the [Practical Peppol
 validator](https://peppol.helger.com/public/locale-en_US/menuitem-validation-ws2)
 that covers a very wide range of in formats. But it is not straightforward
@@ -113,6 +113,7 @@ not happen automatically but users should opt-in to this feature.
 
 However, offering the option of automatic validation is a feature planned
 for the future, see [GitHub issue #78](https://github.com/gflohr/e-invoice-eu/issues/78).
+
 
 ## Validators
 
@@ -163,6 +164,47 @@ arbitrary number of invoice documents simultaneously. If you opt for that
 solution, you can skip the rest of this page.
 
 #### Factur-X/ZUGFeRD
+
+##### Conformo
+
+[Conformo](https://github.com/arsalmurad/conformo) runs the EN 16931, XRechnung,
+and Peppol Schematron rules and the XSDs in plain JavaScript, in Node 20+ or in
+the browser, without Java. It reads the syntax (CII or UBL) and the profile
+from the document and lists which rule sets it ran, with their versions. For a
+Factur-X/ZUGFeRD PDF it validates the embedded XML. Apache-2.0.
+
+<!--qgoda-no-xgettext-->
+
+[% FILTER $CodeGroup %]
+[npm]
+[% FILTER $Highlight "language-sh" %]
+npx @conformo/cli validate invoice.xml
+npx @conformo/cli validate invoice.pdf
+[% END %]
+
+[yarn]
+[% FILTER $Highlight "language-sh" %]
+yarn dlx @conformo/cli validate invoice.xml
+yarn dlx @conformo/cli validate invoice.pdf
+[% END %]
+
+[pnpm]
+[% FILTER $Highlight "language-sh" %]
+pnpm dlx @conformo/cli validate invoice.xml
+pnpm dlx @conformo/cli validate invoice.pdf
+[% END %]
+
+[bun]
+[% FILTER $Highlight "language-sh" %]
+bunx @conformo/cli validate invoice.xml
+bunx @conformo/cli validate invoice.pdf
+[% END %]
+
+[% END %]
+
+<!--/qgoda-no-xgettext-->
+
+For Minimum, Basic WL and Extended it checks the XSD only, not the Factur-X Schematron.
 
 ##### E-Invoice-EU-Validator
 
