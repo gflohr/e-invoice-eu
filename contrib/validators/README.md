@@ -60,7 +60,7 @@ least two pieces of software, the actual validator and a so-called
 
 ### Install Validator
 
-Download the file `validator-*VERSION*-distribution.zip`. It contains a file
+Download the file `validator-*VERSION*.zip`. It contains a file
 `validationtool-*VERSION*-standalone.jar`. Save it as `validationtool.jar`
 in the directory `contrib/validators/kosit`.
 
