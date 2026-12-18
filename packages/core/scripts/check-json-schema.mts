@@ -1,4 +1,4 @@
-import Ajv from 'ajv/dist/2019';
+import Ajv from 'ajv/dist/2019.js';
 import fs from 'fs';
 
 const args = process.argv.slice(2);
