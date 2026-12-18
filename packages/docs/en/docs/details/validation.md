@@ -143,6 +143,8 @@ check all legal requirements before you use them.
 | [xmloom](https://huckcity.github.io/xmloom/) | ✅ | ✅ | ✅ | runs in the browser via WebAssembly (invoice not uploaded); also offline CLI |
 | [Valinvo](https://valinvo.bmk-hub.com/) | ✅ | ✅ | ✅ | official XSD and Schematron rules; no registration for the web validator; invoices processed in memory, not stored; also an MCP endpoint |
 | [RechnungCheck](https://checkxrechnung.com/en/) | ✅ | ✅ | ✅ | XRechnung checked with the KoSIT validator; web tool without an account, files not stored; keyless API, 50 checks a day per IP |
+| [LightningPDF Factur-X/ZUGFeRD](https://lightningpdf.dev/tools/zugferd-validator) | ✅ | ❌ | ❌ | Max 5 MB, files are validated in memory and not stored. |
+| [LightningPDF PEPPOL](https://lightningpdf.dev/tools/zugferd-validator) | ❌ | ✅ | ✅ | Max 5 MB, files are validated in memory and not stored. |
 
 <sup>1</sup> Invoice XML must be extracted for upload<br />
 <sup>2</sup> SOAP (not REST)
