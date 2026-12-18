@@ -126,25 +126,27 @@ Online validators are easy to use but you have to keep in mind that invoices
 contain personal data and may also contain business or trade secrets. Please
 check all legal requirements before you use them.
 
+The following list is in alphabetical order.
+
 | Name                                                                                      | Factur-X/ZUGFeRD     | UBL/CII | API                  | Remarks                                                                           |
 | ----------------------------------------------------------------------------------------- | -------------------- | ------- | -------------------- | --------------------------------------------------------------------------------- |
-| [Peppol Validator](https://peppolvalidator.com/)                                          | ✅&nbsp;<sup>1</sup> | ✅      | ✅                   |                                                                                   |
+| [Beleq](https://beleq.jianlanzhiwei.com/validator/?lang=en) | ✅ | ✅ | ✅ | based on [KoSIT](#kosit-validator) v1.6.3; extracts embedded XML from hybrid ZUGFeRD/Factur-X PDFs in RAM on Frankfurt servers, zero retention, no registration, bilingual per-rule error guides |
+| [Ecosio](https://ecosio.com/en/peppol-and-xml-document-validator/)                        | ✅&nbsp;<sup>1</sup> | ✅      | ❌                   | based on [Practical Peppol](https://peppol.helger.com/public/locale-en_US/menuitem-validation-ws2)) validator                          |
+| [FNFE Service Validator](https://services.fnfe-mpe.org/)                                  | ✅                   | ✅      | ❌                   | Registration required                                                             |
+| [Invowerk](https://invowerk.dev/en/tools/e-rechnung-pruefen)                              | ✅ | ✅ | ✅ | XRechnung checked with the KoSIT validator; web tool without an account, invoice not stored; API key from a free account (10 checks a day) |
+| [LightningPDF Factur-X/ZUGFeRD](https://lightningpdf.dev/tools/zugferd-validator) | ✅ | ❌ | ❌ | Max 5 MB, files are validated in memory and not stored. |
+| [LightningPDF PEPPOL](https://lightningpdf.dev/tools/zugferd-validator) | ❌ | ✅ | ✅ | Max 5 MB, files are validated in memory and not stored. |
 | [NormAPI](https://normapi.com/en/validator)                                               | ✅                   | ✅      | ✅                   | based on [KoSIT](#kosit-validator) validator                                      |
-| [Practical Peppol](https://peppol.helger.com/public/locale-en_US/menuitem-validation-ws2) | ✅&nbsp;<sup>1</sup> | ✅      | ✅&nbsp;<sup>2</sup> |                                                                                   |
-| [Ecosio](https://ecosio.com/en/peppol-and-xml-document-validator/)                        | ✅&nbsp;<sup>1</sup> | ✅      | ❌                   | based on [Practical Peppol](#practical-peppol) validator                          |
+| [Peppol Validator](https://peppolvalidator.com/)                                          | ✅&nbsp;<sup>1</sup> | ✅      | ✅                   |                                                                                   |
 | [portinvoice](https://www.portinvoice.com/)                                               | ✅                   | ✅      | ❌                   |                                                                                   |
+| [Practical Peppol](https://peppol.helger.com/public/locale-en_US/menuitem-validation-ws2) | ✅&nbsp;<sup>1</sup> | ✅      | ✅&nbsp;<sup>2</sup> |                                                                                   |
+| [RechnungCheck](https://checkxrechnung.com/en/) | ✅ | ✅ | ✅ | XRechnung checked with the KoSIT validator; web tool without an account, files not stored; keyless API, 50 checks a day per IP |
+| [Valinvo](https://valinvo.bmk-hub.com/) | ✅ | ✅ | ✅ | official XSD and Schematron rules; no registration for the web validator; invoices processed in memory, not stored; also an MCP endpoint |
+| [W System](https://wsystem.dev/)                                                          | ✅                   | ✅      | ✅                   | Paid service with free tier, API key required after 20 validations per day        |
+| [xmloom](https://huckcity.github.io/xmloom/) | ✅ | ✅ | ✅ | runs in the browser via WebAssembly (invoice not uploaded); also offline CLI |
 | [xmlvalid](https://xmlvalid.com/validate)                                                 | ✅                   | ✅      | ✅                   | runs in the browser, invoice not uploaded<sup>3</sup>; also CLI and GitHub Action |
 | [XSDHub](https://xsdhub.com/)                                                             | ✅                   | ✅      | ✅                   | XML extracted from the PDF in the browser; per-rule explanation pages             |
 | [ZUGFeRD Community](https://www.zugferd-community.net/en/login)                           | ✅                   | ✅      | ❌                   | Registration required                                                             |
-| [FNFE Service Validator](https://services.fnfe-mpe.org/)                                  | ✅                   | ✅      | ❌                   | Registration required                                                             |
-| [W System](https://wsystem.dev/)                                                          | ✅                   | ✅      | ✅                   | Paid service with free tier, API key required after 20 validations per day        |
-| [Invowerk](https://invowerk.dev/en/tools/e-rechnung-pruefen)                              | ✅ | ✅ | ✅ | XRechnung checked with the KoSIT validator; web tool without an account, invoice not stored; API key from a free account (10 checks a day) |
-| [Beleq](https://beleq.jianlanzhiwei.com/validator/?lang=en) | ✅ | ✅ | ✅ | based on [KoSIT](#kosit-validator) v1.6.3; extracts embedded XML from hybrid ZUGFeRD/Factur-X PDFs in RAM on Frankfurt servers, zero retention, no registration, bilingual per-rule error guides |
-| [xmloom](https://huckcity.github.io/xmloom/) | ✅ | ✅ | ✅ | runs in the browser via WebAssembly (invoice not uploaded); also offline CLI |
-| [Valinvo](https://valinvo.bmk-hub.com/) | ✅ | ✅ | ✅ | official XSD and Schematron rules; no registration for the web validator; invoices processed in memory, not stored; also an MCP endpoint |
-| [RechnungCheck](https://checkxrechnung.com/en/) | ✅ | ✅ | ✅ | XRechnung checked with the KoSIT validator; web tool without an account, files not stored; keyless API, 50 checks a day per IP |
-| [LightningPDF Factur-X/ZUGFeRD](https://lightningpdf.dev/tools/zugferd-validator) | ✅ | ❌ | ❌ | Max 5 MB, files are validated in memory and not stored. |
-| [LightningPDF PEPPOL](https://lightningpdf.dev/tools/zugferd-validator) | ❌ | ✅ | ✅ | Max 5 MB, files are validated in memory and not stored. |
 
 <sup>1</sup> Invoice XML must be extracted for upload<br />
 <sup>2</sup> SOAP (not REST)
