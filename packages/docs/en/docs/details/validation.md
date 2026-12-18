@@ -165,7 +165,8 @@ Other solutions are:
 
 | Name | Language | Factur-X/ZUGFeRD | UBL/CII | Speed&nbsp;<sup>1</sup> | Remarks |
 | ---- | -------- | ---------------- | ------- | ----- | ------- |
-| [Conformo](https://github.com/arsalmurad/conformo) | JavaScript | ✅&nbsp;<sup>2</sup> | ✅ | 🚀 | Runs the EN 16931, XRechnung, and Peppol Schematron rules in plain JavaScript, in Node 20+ or in the browser, without Java. XSD validation runs in Node 20+ only. It reads the syntax (CII or UBL) and the profile from the document and lists which rule sets it ran, with their versions. For a Factur-X/ZUGFeRD PDF it validates the embedded XML. || [xmloom](https://github.com/Huckcity/xmloom) | Rust | ✅ |✅ | 🚀 | Available as a standalone CLI binary, Python wheel, and Node/WASM package.
+| [Conformo](https://github.com/arsalmurad/conformo) | JavaScript | ✅&nbsp;<sup>2</sup> | ✅ | 🚀 | Runs the EN 16931, XRechnung, and Peppol Schematron rules in plain JavaScript, in Node 20+ or in the browser, without Java. XSD validation runs in Node 20+ only. It reads the syntax (CII or UBL) and the profile from the document and lists which rule sets it ran, with their versions. For a Factur-X/ZUGFeRD PDF it validates the embedded XML. |
+| [xmloom](https://github.com/Huckcity/xmloom) | Rust | ✅ |✅ | 🚀 | Available as a standalone CLI binary, Python wheel, and Node/WASM package.
 | <span id="mustang-project"></span>[Mustang project](https://github.com/ZUGFeRD/mustangproject) | Java | ✅ |✅ | 🐌 | |
 | [E-Invoice-EU-Validator](https://github.com/gflohr/e-invoice-eu-validator) | Java | ✅ |✅ | 🚲 | API wrapper around [MustangProject](#mustang-project) |
 | [Practical Peppol validator](https://peppol.helger.com/public/locale-en_US/menuitem-validation-ws2) | Java | ✅&nbsp;<sup>3</sup> |✅ | 🚲 | Ask the author for setting the service up locally. |
