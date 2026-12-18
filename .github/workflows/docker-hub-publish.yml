@@ -10,6 +10,10 @@ on:
         description: "Version tag to publish (e.g. 1.2.3)"
         required: false
         type: string
+      ref:
+        description: "Git ref or SHA to check out (defaults to workflow ref)"
+        required: false
+        type: string
 
 env:
   REGISTRY: docker.io
@@ -17,6 +21,7 @@ env:
 
 jobs:
   build:
+    if: github.event_name != 'workflow_dispatch' || github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
 
     permissions:
@@ -27,6 +32,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
+        with:
+          ref: ${{ inputs.ref || '' }}
 
       - name: Set up QEMU
         uses: docker/setup-qemu-action@v4
