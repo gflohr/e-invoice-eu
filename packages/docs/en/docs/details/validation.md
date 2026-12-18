@@ -141,6 +141,7 @@ check all legal requirements before you use them.
 | [Invowerk](https://invowerk.dev/en/tools/e-rechnung-pruefen)                              | ✅ | ✅ | ✅ | XRechnung checked with the KoSIT validator; web tool without an account, invoice not stored; API key from a free account (10 checks a day) |
 | [Beleq](https://beleq.jianlanzhiwei.com/validator/?lang=en) | ✅ | ✅ | ✅ | based on [KoSIT](#kosit-validator) v1.6.3; extracts embedded XML from hybrid ZUGFeRD/Factur-X PDFs in RAM on Frankfurt servers, zero retention, no registration, bilingual per-rule error guides |
 | [xmloom](https://huckcity.github.io/xmloom/) | ✅ | ✅ | ✅ | runs in the browser via WebAssembly (invoice not uploaded); also offline CLI |
+| [Valinvo](https://valinvo.bmk-hub.com/) | ✅ | ✅ | ✅ | official XSD and Schematron rules; no registration for the web validator; invoices processed in memory, not stored; also an MCP endpoint |
 
 <sup>1</sup> Invoice XML must be extracted for upload<br />
 <sup>2</sup> SOAP (not REST)
