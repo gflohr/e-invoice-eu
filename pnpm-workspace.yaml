@@ -7,57 +7,12 @@ allowBuilds:
   esbuild: true
   pnpm: true
 linkWorkspacePackages: true
-minimumReleaseAgeExclude:
-  - "@biomejs/biome@2.6.5"
-  - "@biomejs/cli-android-arm64@2.6.5"
-  - "@biomejs/cli-android-x64@2.6.5"
-  - "@biomejs/cli-darwin-arm64@2.6.5"
-  - "@biomejs/cli-darwin-x64@2.6.5"
-  - "@biomejs/cli-linux-arm64-musl@2.6.5"
-  - "@biomejs/cli-linux-arm64@2.6.5"
-  - "@biomejs/cli-linux-x64-musl@2.6.5"
-  - "@biomejs/cli-linux-x64@2.6.5"
-  - "@biomejs/cli-win32-arm64@2.6.5"
-  - "@biomejs/cli-win32-x64@2.6.5"
-  - "@nestjs/common@12.3.3 || 12.7.3"
-  - "@nestjs/config@12.1.0"
-  - "@nestjs/core@12.3.3 || 12.7.3"
-  - "@nestjs/platform-express@12.3.3 || 12.7.3"
-  - "@nestjs/testing@12.3.3 || 12.7.3"
-  - "@rollup/rollup-android-arm-eabi@4.67.5 || 4.68.4 || 5.0.4"
-  - "@rollup/rollup-android-arm64@4.67.5 || 4.68.4 || 5.0.4"
-  - "@rollup/rollup-android-x64@4.67.5 || 4.68.4 || 5.0.4"
-  - "@rollup/rollup-darwin-arm64@4.67.5 || 4.68.4 || 5.0.4"
-  - "@rollup/rollup-darwin-x64@4.67.5 || 4.68.4 || 5.0.4"
-  - "@rollup/rollup-freebsd-arm64@4.67.5 || 4.68.4 || 5.0.4"
-  - "@rollup/rollup-freebsd-x64@4.67.5 || 4.68.4 || 5.0.4"
-  - "@rollup/rollup-linux-arm-gnueabihf@4.67.5 || 4.68.4 || 5.0.4"
-  - "@rollup/rollup-linux-arm-musleabihf@4.67.5 || 4.68.4 || 5.0.4"
-  - "@rollup/rollup-linux-arm64-gnu@4.67.5 || 4.68.4 || 5.0.4"
-  - "@rollup/rollup-linux-arm64-musl@4.67.5 || 4.68.4 || 5.0.4"
-  - "@rollup/rollup-linux-loong64-gnu@4.67.5 || 4.68.4 || 5.0.4"
-  - "@rollup/rollup-linux-loong64-musl@4.67.5 || 4.68.4 || 5.0.4"
-  - "@rollup/rollup-linux-ppc64-gnu@4.67.5 || 4.68.4 || 5.0.4"
-  - "@rollup/rollup-linux-ppc64-musl@4.67.5 || 4.68.4 || 5.0.4"
-  - "@rollup/rollup-linux-riscv64-gnu@4.67.5 || 4.68.4 || 5.0.4"
-  - "@rollup/rollup-linux-riscv64-musl@4.67.5 || 4.68.4 || 5.0.4"
-  - "@rollup/rollup-linux-s390x-gnu@4.67.5 || 4.68.4 || 5.0.4"
-  - "@rollup/rollup-linux-x64-gnu@4.67.5 || 4.68.4 || 5.0.4"
-  - "@rollup/rollup-linux-x64-musl@4.67.5 || 4.68.4 || 5.0.4"
-  - "@rollup/rollup-openbsd-x64@4.67.5 || 4.68.4 || 5.0.4"
-  - "@rollup/rollup-openharmony-arm64@4.67.5 || 4.68.4 || 5.0.4"
-  - "@rollup/rollup-win32-arm64-msvc@4.67.5 || 4.68.4 || 5.0.4"
-  - "@rollup/rollup-win32-ia32-msvc@4.67.5 || 4.68.4 || 5.0.4"
-  - "@rollup/rollup-win32-x64-gnu@4.67.5 || 4.68.4 || 5.0.4"
-  - "@rollup/rollup-win32-x64-msvc@4.67.5 || 4.68.4 || 5.0.4"
-  - jsonpath-plus@11.3.0
-  - rimraf@6.1.4
-  - rollup@4.67.5 || 4.68.4 || 5.0.4
-  - lint-staged@17.6.1
-  - "@isaacs/nonrecursive-glob-match@1.1.7"
-  - glob@15.0.8
-  - minimatch@11.0.16
-  - sass-loader@17.2.0
-  - webpack@5.114.1
 overrides:
-  glob@>=9.0.0 <=14.0.1: ^14.0.2
+  css-what@>=2.0.0 <8.1.0: ^8.1.0
+  glob@<=14.0.5: ^14.0.6
+  minimatch@>=11.0.6 <=11.0.9: ^11.0.10
+  minimatch@>=7.0.0 <11.0.1: ^11.0.1
+  minimatch@>=7.4.0 <=11.0.7: ^11.0.8
+  semver@>=7.0.0 <7.8.6: ^7.8.6
+  terser@>=5.0.0 <5.51.3: ^5.51.3
+  vite@>=8.3.0 <8.3.7: ^8.3.7
