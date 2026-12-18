@@ -1,16 +1,5 @@
 # @e-invoice-eu/core
 
-## 3.5.0
-
-### Minor Changes
-
-- 830e088: Add the format CIUS-RO-UBL for e-invoices in Romania (RO e-Factura).
-
-### Patch Changes
-
-- ee99b3d: Cache the compiled invoice validators per format instead of compiling the
-  invoice JSON schema on every call of `InvoiceService.generate()`.
-
 ## 3.4.4
 
 ### Patch Changes
