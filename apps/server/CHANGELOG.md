@@ -1,5 +1,20 @@
 # @e-invoice-eu/server
 
+## 3.5.0
+
+### Minor Changes
+
+- b33c7ec: Upgrade all dependencies to latest (except TypeScript, because of NodeJS).
+
+### Patch Changes
+
+- 86fd78d: Upgrade all dependencies except for TypeScript.
+- Updated dependencies [86fd78d]
+- Updated dependencies [86fd78d]
+- Updated dependencies [86fd78d]
+- Updated dependencies [b33c7ec]
+  - @e-invoice-eu/core@3.5.0
+
 ## 3.4.4
 
 ### Patch Changes

@@ -1,5 +1,17 @@
 # @e-invoice-eu/core
 
+## 3.5.0
+
+### Minor Changes
+
+- 86fd78d: Add the format CIUS-RO-UBL for e-invoices in Romania (RO e-Factura).
+- b33c7ec: Upgrade all dependencies to latest (except TypeScript, because of NodeJS).
+
+### Patch Changes
+
+- 86fd78d: Cache the compiled invoice validators per format instead of compiling the invoice JSON schema on every call of InvoiceService.generate().
+- 86fd78d: Upgrade all dependencies except for TypeScript.
+
 ## 3.4.4
 
 ### Patch Changes
