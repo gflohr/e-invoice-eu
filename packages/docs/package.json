@@ -18,7 +18,6 @@
 		"bootstrap": "~>5.3.9",
 		"bootstrap-icons": "^1.13.2",
 		"caniuse-lite": "^1.0.30001835",
-		"clean-webpack-plugin": "^4.0.0",
 		"copy-webpack-plugin": "^14.0.0",
 		"css-loader": "^7.1.5",
 		"css-minimizer-webpack-plugin": "^8.0.0",
