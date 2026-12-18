@@ -1,7 +1,9 @@
 {
 	"$schema": "https://biomejs.dev/schemas/2.6.8/schema.json",
 	"vcs": { "enabled": true, "clientKind": "git", "useIgnoreFile": true },
-	"files": { "includes": ["**", "!!**/dist", "!!**/*.svg"] },
+	"files": {
+		"includes": ["**", "!!**/dist", "!!**/*.svg", "!!.changeset/**"]
+	},
 	"formatter": {
 		"enabled": true,
 		"formatWithErrors": false,
@@ -43,7 +45,8 @@
 				"noNamespace": "error",
 				"useArrayLiterals": "error",
 				"useAsConstAssertion": "error",
-				"useConst": "error"
+				"useConst": "error",
+				"useImportType": "error"
 			},
 			"suspicious": {
 				"noClassAssign": "off",

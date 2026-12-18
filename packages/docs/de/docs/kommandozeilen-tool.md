@@ -1,3 +1,3 @@
 ---
-main: /en/docs/cli.md
----
+
+## main: /en/docs/cli.md

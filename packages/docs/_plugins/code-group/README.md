@@ -2,7 +2,7 @@
 
 ## Example
 
-```
+````
 [% USE CodeGroup %]
 [JavaScript]
 ```js
@@ -11,9 +11,10 @@ const config = {
 };
 
 export default config;
-```
+````
 
 [TypeScript]
+
 ```typescript
 import { Config } from 'qgoda';
 
@@ -24,5 +25,7 @@ const config: Config = {
 export default config;
 ```
 [% END %]
+
 ```
 
+```

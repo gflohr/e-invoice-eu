@@ -1,10 +1,10 @@
 #! /usr/bin/env node
 
-import { JSONSchemaType } from 'ajv';
+import type { JSONSchemaType } from 'ajv';
 import * as fs from 'fs';
 import * as yaml from 'js-yaml';
 
-import { Invoice } from '../src/invoice/invoice.interface.js';
+import type { Invoice } from '../src/invoice/invoice.interface.js';
 import {
 	mappingValuePattern,
 	sectionReferencePattern,

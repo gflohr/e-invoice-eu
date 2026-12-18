@@ -1,4 +1,5 @@
 ---
+
 title: Factur-X/ZUGFeRD
 name: factur-x-zugferd
 section: e-invoice-formats

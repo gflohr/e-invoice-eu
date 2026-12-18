@@ -1,6 +1,6 @@
 import { beforeEach, describe, expect, it } from 'vitest';
 
-import { Logger } from '../logger.interface';
+import type { Logger } from '../logger.interface';
 import { FormatXRECHNUNGCIIService } from './format-xrechnung-cii.service';
 
 describe('XRECHNUNG-CII', () => {

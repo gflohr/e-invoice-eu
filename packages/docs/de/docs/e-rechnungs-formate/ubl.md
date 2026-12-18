@@ -1,3 +1,3 @@
 ---
-main: /en/docs/e-invoice-formats/ubl.md
----
+
+## main: /en/docs/e-invoice-formats/ubl.md

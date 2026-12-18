@@ -1,4 +1,5 @@
 ---
+
 title: AI Supported Documentation
 name: ai-supported-documentation
 section: basics

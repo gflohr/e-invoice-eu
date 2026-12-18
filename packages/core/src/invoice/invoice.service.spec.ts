@@ -1,7 +1,7 @@
-import { ErrorObject, ValidationError } from 'ajv/dist/2019';
+import { type ErrorObject, ValidationError } from 'ajv/dist/2019.js';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { ValidationService } from '../validation/validation.service';
-import { Invoice } from './invoice.interface';
+import type { Invoice } from './invoice.interface';
 import { InvoiceService } from './invoice.service';
 
 describe('InvoiceService', () => {
@@ -68,6 +68,29 @@ describe('InvoiceService', () => {
 			expect.anything(),
 			input,
 		);
+
+		validateSpy.mockRestore();
+	});
+
+	it('should reuse the compiled validator for the same format', async () => {
+		const validateSpy = vi
+			.spyOn(ValidationService.prototype, 'validate')
+			.mockReturnValue({ 'ubl:Invoice': {} });
+
+		const input = {} as unknown as Invoice;
+		const options = { lang: 'en-us', attachments: [] };
+
+		await service.generate(input, { ...options, format: 'UBL' });
+		await new InvoiceService(logger).generate(input, {
+			...options,
+			format: 'ubl',
+		});
+		await service.generate(input, { ...options, format: 'CII' });
+
+		expect(validateSpy).toHaveBeenCalledTimes(3);
+		const [ubl1, ubl2, cii] = validateSpy.mock.calls.map(call => call[1]);
+		expect(ubl2).toBe(ubl1);
+		expect(cii).not.toBe(ubl1);
 
 		validateSpy.mockRestore();
 	});

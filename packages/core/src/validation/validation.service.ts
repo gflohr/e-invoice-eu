@@ -1,6 +1,10 @@
-import { ErrorObject, ValidateFunction, ValidationError } from 'ajv/dist/2019';
+import {
+	type ErrorObject,
+	type ValidateFunction,
+	ValidationError,
+} from 'ajv/dist/2019.js';
 
-import { Logger } from '../logger.interface';
+import type { Logger } from '../logger.interface';
 
 export class ValidationService {
 	constructor(private readonly logger: Logger) {}

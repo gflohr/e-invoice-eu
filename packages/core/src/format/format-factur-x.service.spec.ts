@@ -4,7 +4,7 @@ import {
 	PDFArray,
 	PDFDict,
 	PDFDocument,
-	PDFHexString,
+	type PDFHexString,
 	PDFName,
 	PDFNumber,
 	PDFRawStream,
@@ -22,7 +22,7 @@ import {
 	vi,
 } from 'vitest';
 
-import { Invoice, InvoiceServiceOptions } from '../invoice';
+import type { Invoice, InvoiceServiceOptions } from '../invoice';
 import { Package } from '../package';
 import { FormatCIIService, FULL_CII } from './format-cii.service';
 import { FormatFacturXService } from './format-factur-x.service';

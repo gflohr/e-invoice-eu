@@ -1,3 +1,3 @@
 ---
-main: /en/docs/details/validation.md
----
+
+## main: /en/docs/details/validation.md

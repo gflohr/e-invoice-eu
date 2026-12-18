@@ -1,21 +1,28 @@
 import {
 	AFRelationship,
 	PDFArray,
-	PDFDict,
+	type PDFDict,
 	PDFDocument,
 	PDFHexString,
 	PDFName,
 	PDFNumber,
 	PDFString,
 } from '@cantoo/pdf-lib';
-import { EInvoiceMIMEType, Invoice } from '@e-invoice-eu/core';
+import type { EInvoiceMIMEType, Invoice } from '@e-invoice-eu/core';
 import { Textdomain } from '@esgettext/runtime';
 import { create } from 'xmlbuilder2';
-import { XMLBuilder } from 'xmlbuilder2/lib/interfaces';
-import { FileInfo, InvoiceServiceOptions } from '../invoice/invoice.service';
+import type { XMLBuilder } from 'xmlbuilder2/lib/interfaces';
+import type {
+	FileInfo,
+	InvoiceServiceOptions,
+} from '../invoice/invoice.service';
 import { Package as pkg } from '../package';
-import { EInvoiceFormat } from './format.e-invoice-format.interface';
-import { FormatCIIService, FULL_CII, FXProfile } from './format-cii.service';
+import type { EInvoiceFormat } from './format.e-invoice-format.interface';
+import {
+	FormatCIIService,
+	FULL_CII,
+	type FXProfile,
+} from './format-cii.service';
 
 type FacturXConformanceLevel =
 	| 'MINIMUM'

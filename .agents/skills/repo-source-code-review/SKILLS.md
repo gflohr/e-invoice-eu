@@ -1,4 +1,5 @@
 ---
+
 name: repo-source-code-review
 description: Review pull requests and source code changes. Use when reviewing PRs, validating implementation patterns, or checking code quality before merging. Covers code quality checks, type safety, documentation review, test coverage, and common issues to watch for.
 ---
@@ -25,22 +26,22 @@ Guide for reviewing PRs and source code changes in the entire monorepo.
 
 ### Code Quality
 
-| Check             | Requirement                                                           |
-| ----------------- | --------------------------------------------------------------------- |
-| Naming            | Matches existing patterns.                                            |
-| Purity annotation | `// @__NO_SIDE_EFFECTS__` before pure factory functions               |
-| Import extensions | Imports do not use `.ts` extension                                    |
-| Interface vs type | Prefer `type` over `interface`.                                       |
-| Folder structure  | Each API has a barrel file `index.ts`                                 |
+| Check             | Requirement                                             |
+| ----------------- | ------------------------------------------------------- |
+| Naming            | Matches existing patterns.                              |
+| Purity annotation | `// @__NO_SIDE_EFFECTS__` before pure factory functions |
+| Import extensions | Imports do not use `.ts` extension                      |
+| Interface vs type | Prefer `type` over `interface`.                         |
+| Folder structure  | Each API has a barrel file `index.ts`                   |
 
 **Good — purity annotation:**
 
 ```typescript
 // @__NO_SIDE_EFFECTS__
 export function string(message?: ErrorMessage<StringIssue>): StringSchema {
-  return {
-    /* ... */
-  };
+	return {
+		/* ... */
+	};
 }
 ```
 
@@ -48,9 +49,9 @@ export function string(message?: ErrorMessage<StringIssue>): StringSchema {
 
 ```typescript
 export function string(message?: ErrorMessage<StringIssue>): StringSchema {
-  return {
-    /* ... */
-  };
+	return {
+		/* ... */
+	};
 }
 ```
 
@@ -66,23 +67,23 @@ export function string(message?: ErrorMessage<StringIssue>): StringSchema {
 
 ```typescript
 export function minLength<
-  TInput extends LengthInput,
-  TRequirement extends number,
+	TInput extends LengthInput,
+	TRequirement extends number,
 >(
-  requirement: TRequirement,
-  message?: ErrorMessage<MinLengthIssue<TInput, TRequirement>>
+	requirement: TRequirement,
+	message?: ErrorMessage<MinLengthIssue<TInput, TRequirement>>,
 ): MinLengthAction<TInput, TRequirement>;
 ```
 
 ### Documentation
 
-| Check            | Requirement                                       |
-| ---------------- | ------------------------------------------------- |
-| TypeDoc present  | All exported functions have JSDoc                 |
-| First line       | Action verb matching function purpose (see below) |
-| `@param` tags    | Every parameter documented                        |
-| `@returns` tag   | Return value documented                           |
-| Overloads        | Every overload has its own complete TypeDoc block |
+| Check           | Requirement                                       |
+| --------------- | ------------------------------------------------- |
+| TypeDoc present | All exported functions have JSDoc                 |
+| First line      | Action verb matching function purpose (see below) |
+| `@param` tags   | Every parameter documented                        |
+| `@returns` tag  | Return value documented                           |
+| Overloads       | Every overload has its own complete TypeDoc block |
 
 ### Tests
 

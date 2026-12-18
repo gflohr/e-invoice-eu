@@ -1,9 +1,11 @@
 ---
+
 title: The Command "format"
 name: command-format
 section: cli
 description: You can get a list of all supported e-invoice output formats of E-Invoice-EU or information about a particular output format with the command <code>format</code>.
 ---
+
 <!--qgoda-no-xgettext-->
 [% USE q = Qgoda %]
 [% USE Highlight %]

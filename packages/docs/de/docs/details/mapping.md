@@ -1,3 +1,3 @@
 ---
-main: /en/docs/details/mapping.md
----
+
+## main: /en/docs/details/mapping.md

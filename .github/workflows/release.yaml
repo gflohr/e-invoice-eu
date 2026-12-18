@@ -127,7 +127,7 @@ jobs:
           create-github-releases: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          HUSKY: '0'
+          HUSKY: "0"
 
       - name: Dispatch Docker Publish Workflow
         if: steps.publish.outputs.published == 'true'

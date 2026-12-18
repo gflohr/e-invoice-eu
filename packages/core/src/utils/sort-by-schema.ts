@@ -1,5 +1,5 @@
-import { JSONSchemaType } from 'ajv';
-import { ExpandObject } from 'xmlbuilder2/lib/interfaces';
+import type { JSONSchemaType } from 'ajv';
+import type { ExpandObject } from 'xmlbuilder2/lib/interfaces';
 
 export function sortBySchema<T>(data: T, schema: JSONSchemaType<T>): T {
 	if (typeof data !== 'object' || data === null) {

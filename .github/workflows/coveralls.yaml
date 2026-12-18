@@ -3,7 +3,7 @@ name: Upload Coverage to Coveralls
 on:
   push:
     branches:
-      - 'main'
+      - "main"
 
 jobs:
   test:

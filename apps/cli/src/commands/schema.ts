@@ -1,10 +1,10 @@
 import { invoiceSchema, mappingSchema } from '@e-invoice-eu/core';
 import { Textdomain } from '@esgettext/runtime';
 import * as fs from 'fs/promises';
-import { Arguments, Argv, InferredOptionTypes } from 'yargs';
+import type { Arguments, Argv, InferredOptionTypes } from 'yargs';
 
-import { Command } from '../command';
-import { coerceOptions, OptSpec } from '../optspec';
+import type { Command } from '../command';
+import { coerceOptions, type OptSpec } from '../optspec';
 import { Package } from '../package';
 import { safeStdoutWrite } from '../safe-stdout-write';
 

@@ -1,4 +1,5 @@
 ---
+
 location: /{lingua}/docs/index.html
 title: E-Invoice-EU
 name: documentation

@@ -1,4 +1,5 @@
 ---
+
 name: repo-structure-navigate
 description: Navigate the e-invoice-eu repository structure. Use when looking for files, understanding the codebase layout, finding schema definitions, locating tests, API docs, or guide pages. Covers monorepo layout, library architecture, file naming conventions, and quick lookups.
 ---
@@ -33,14 +34,15 @@ e-invoice-eu/
 | `format/`   | Output format generators.       | `format-cii/`, `format-ubl/`, `format-factur-x/`. |
 | `invoice/`  | Invoice representation.         |                                                   |
 | `locale/`   | Binary translations (`.mo`)     | `de/`, `fr/`, `bg/`.                              |
-| `types/`    | TypeScript definitions          | `schema.ts`, `issue.ts`, `dataset.ts`         |
-| `utils/`    | Internal helpers (prefixed `_`) | `_addIssue/`, `_stringify/`, `ValiError/`     |
-| `storages/` | Global state                    | Config, message storage                       |
+| `types/`    | TypeScript definitions          | `schema.ts`, `issue.ts`, `dataset.ts`             |
+| `utils/`    | Internal helpers (prefixed `_`) | `_addIssue/`, `_stringify/`, `ValiError/`         |
+| `storages/` | Global state                    | Config, message storage                           |
 
 ### Output Formats
 
 - CII (XML)
 - UBL (XML)
+- CIUS-RO-UBL (XML)
 - Factur-X-Minimum (PDF/A, CII)
 - Factur-X-Basic-WL (PDF/A, CII)
 - Factur-X-Basic (PDF/A, CII)
@@ -60,7 +62,7 @@ The backends in `packages/core/src/format` use inheritance, for example:
 
 ### Schemas
 
-in 
+in
 
 - `invoice` - an invoice document
 - `mapping` - a spreadsheet-to-invoice mapping

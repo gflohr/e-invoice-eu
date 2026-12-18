@@ -1,3 +1,3 @@
 ---
-main: /en/docs/cli/installation.md
----
+
+## main: /en/docs/cli/installation.md

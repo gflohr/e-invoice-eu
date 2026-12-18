@@ -1,6 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import type { Arguments } from 'yargs';
-import { coerceOptions, OptSpec } from './optspec';
+import { coerceOptions, type OptSpec } from './optspec';
 
 vi.mock('./package', () => ({
 	Package: { getName: vi.fn(() => 'test-program') },

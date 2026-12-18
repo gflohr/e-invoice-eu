@@ -1,4 +1,4 @@
-import { ExpandObject } from 'xmlbuilder2/lib/interfaces';
+import type { ExpandObject } from 'xmlbuilder2/lib/interfaces';
 
 /**
  * Overwrite a node if not existing, recursively creating all intermediate

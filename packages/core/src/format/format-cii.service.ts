@@ -1,15 +1,15 @@
-import { Invoice } from '@e-invoice-eu/core';
-import { type JSONSchemaType } from 'ajv';
+import type { Invoice } from '@e-invoice-eu/core';
+import type { JSONSchemaType } from 'ajv';
 import * as jsonpath from 'jsonpath-plus';
-import { ExpandObject } from 'xmlbuilder2/lib/interfaces';
-import { ValueAddedTaxPointDateCode } from '../invoice/invoice.interface';
-import { InvoiceServiceOptions } from '../invoice/invoice.service';
+import type { ExpandObject } from 'xmlbuilder2/lib/interfaces';
+import type { ValueAddedTaxPointDateCode } from '../invoice/invoice.interface';
+import type { InvoiceServiceOptions } from '../invoice/invoice.service';
 import { addCurrency } from '../utils/add-currency';
 import { prependKey } from '../utils/prepend-key';
 import { prunePath } from '../utils/prune-path';
 import { renameKey } from '../utils/rename-key';
 import { vivifyPath } from '../utils/vivify-path';
-import { EInvoiceFormat } from './format.e-invoice-format.interface';
+import type { EInvoiceFormat } from './format.e-invoice-format.interface';
 import { FormatUBLService } from './format-ubl.service';
 
 // Flags for Factur-X usage.

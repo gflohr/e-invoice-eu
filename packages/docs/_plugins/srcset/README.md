@@ -11,4 +11,3 @@ magick-tools --in=photo.heic --out-photo.jpeg \
 	srcset
 	unsharp
 ```
-

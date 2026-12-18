@@ -41,7 +41,7 @@ issue_enrichment:
       - label: tests
         instructions: Everything related to tests or testing.
       - label: ubl
-        instructions: 'Issues related to UBL output. The XML namespaces for UBL are cac: and cbc: (and ubl: for the top-level ubl:Invoice element).'
+        instructions: "Issues related to UBL output. The XML namespaces for UBL are cac: and cbc: (and ubl: for the top-level ubl:Invoice element)."
       - label: user-experience
         instructions: Everything that is related to the usability and ease of interaction with the software, not just every enhancement.
       - label: core

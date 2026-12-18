@@ -2,7 +2,7 @@ name: Nightly Trivy Scan
 
 on:
   schedule:
-    - cron: '0 3 * * *'
+    - cron: "0 3 * * *"
   workflow_dispatch: # Allow manual runs.
 
 concurrency:
