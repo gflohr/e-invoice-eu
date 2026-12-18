@@ -7,6 +7,43 @@ allowBuilds:
   esbuild: true
   pnpm: true
 linkWorkspacePackages: true
+minimumReleaseAgeExclude:
+  - "@isaacs/nonrecursive-glob-match@1.1.7"
+  - "@nestjs/common@12.7.3"
+  - "@nestjs/core@12.7.3"
+  - "@nestjs/platform-express@12.7.3"
+  - "@nestjs/testing@12.7.3"
+  - "@rollup/rollup-android-arm-eabi@5.0.4"
+  - "@rollup/rollup-android-arm64@5.0.4"
+  - "@rollup/rollup-android-x64@5.0.4"
+  - "@rollup/rollup-darwin-arm64@5.0.4"
+  - "@rollup/rollup-darwin-x64@5.0.4"
+  - "@rollup/rollup-freebsd-arm64@5.0.4"
+  - "@rollup/rollup-freebsd-x64@5.0.4"
+  - "@rollup/rollup-linux-arm-gnueabihf@5.0.4"
+  - "@rollup/rollup-linux-arm-musleabihf@5.0.4"
+  - "@rollup/rollup-linux-arm64-gnu@5.0.4"
+  - "@rollup/rollup-linux-arm64-musl@5.0.4"
+  - "@rollup/rollup-linux-loong64-gnu@5.0.4"
+  - "@rollup/rollup-linux-loong64-musl@5.0.4"
+  - "@rollup/rollup-linux-ppc64-gnu@5.0.4"
+  - "@rollup/rollup-linux-ppc64-musl@5.0.4"
+  - "@rollup/rollup-linux-riscv64-gnu@5.0.4"
+  - "@rollup/rollup-linux-riscv64-musl@5.0.4"
+  - "@rollup/rollup-linux-s390x-gnu@5.0.4"
+  - "@rollup/rollup-linux-x64-gnu@5.0.4"
+  - "@rollup/rollup-linux-x64-musl@5.0.4"
+  - "@rollup/rollup-openbsd-x64@5.0.4"
+  - "@rollup/rollup-openharmony-arm64@5.0.4"
+  - "@rollup/rollup-win32-arm64-msvc@5.0.4"
+  - "@rollup/rollup-win32-ia32-msvc@5.0.4"
+  - "@rollup/rollup-win32-x64-gnu@5.0.4"
+  - "@rollup/rollup-win32-x64-msvc@5.0.4"
+  - glob@15.0.8
+  - minimatch@11.0.16
+  - rollup@5.0.4
+  - sass-loader@17.2.0
+  - webpack@5.114.1
 overrides:
   css-what@>=2.0.0 <8.1.0: ^8.1.0
   glob@<=14.0.5: ^14.0.6

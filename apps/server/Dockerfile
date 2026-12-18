@@ -5,7 +5,7 @@ ENV CI=true
 
 WORKDIR /app
 
-RUN npm install -g pnpm@12.21.0
+RUN npm install -g pnpm@12.30.1
 
 COPY pnpm-lock.yaml pnpm-workspace.yaml package.json tsconfig.json ./
 COPY packages ./packages
