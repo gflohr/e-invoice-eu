@@ -147,6 +147,7 @@ check all legal requirements before you use them.
 | [ZUGFeRD Community](https://www.zugferd-community.net/en/login)                           | ✅                   | ✅      | ❌                   | Registration required                                                             |
 | [FNFE Service Validator](https://services.fnfe-mpe.org/)                                  | ✅                   | ✅      | ❌                   | Registration required                                                             |
 | [W System](https://wsystem.dev/)                                                          | ✅                   | ✅      | ✅                   | Paid service with free tier, API key required after 20 validations per day        |
+| [Invowerk](https://invowerk.dev/en/tools/e-rechnung-pruefen)                              | ✅ | ✅ | ✅ | XRechnung checked with the KoSIT validator; web tool without an account, invoice not stored; API key from a free account (10 checks a day) |
 
 <sup>1</sup> Invoice XML must be extracted for upload<br />
 <sup>2</sup> SOAP (not REST)
