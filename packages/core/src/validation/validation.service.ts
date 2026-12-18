@@ -2,7 +2,7 @@ import {
 	type ErrorObject,
 	type ValidateFunction,
 	ValidationError,
-} from 'ajv/dist/2019';
+} from 'ajv/dist/2019.js';
 
 import type { Logger } from '../logger.interface';
 
