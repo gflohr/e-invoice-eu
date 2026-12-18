@@ -101,19 +101,9 @@ documentation](https://docs.peppol.eu/poacc/billing/3.0/).
 
 ## Why is No Validation Built In E-Invoice-EU?
 
-Most known validators are written in Java and they only cover a certain subset
-of different formats. The only exception is the [Practical Peppol
-validator](https://peppol.helger.com/public/locale-en_US/menuitem-validation-ws2)
-that covers a very wide range of in formats. But it is not straightforward
-to set up or integrate into another software.
-
-That limits the choice to online validators but that would mean that invoice
-data would be sent over the internet and for data privacy reasons, this should
-not happen automatically but users should opt-in to this feature.
-
-However, offering the option of automatic validation is a feature planned
-for the future, see [GitHub issue #78](https://github.com/gflohr/e-invoice-eu/issues/78).
-
+Offering the option of automatic validation is a feature planned
+for the future, see [GitHub issue #78](https://github.com/gflohr/e-invoice-eu/issues/78)
+and [GitHub issue #681](https://github.com/gflohr/e-invoice-eu/issues/681).
 
 ## Validators
 
@@ -170,6 +160,7 @@ Other solutions are:
 | Name | Language | Factur-X/ZUGFeRD | UBL/CII | Speed&nbsp;<sup>1</sup> | Remarks |
 | ---- | -------- | ---------------- | ------- | ----- | ------- |
 | [Conformo](https://github.com/arsalmurad/conformo) | JavaScript | ✅&nbsp;<sup>2</sup> | ✅ | 🚀 | Runs the EN 16931, XRechnung, and Peppol Schematron rules and the XSDs in plain JavaScript, in Node 20+ or in the browser, without Java. It reads the syntax (CII or UBL) and the profile from the document and lists which rule sets it ran, with their versions. For a Factur-X/ZUGFeRD PDF it validates the embedded XML. |
+| [xmloom](https://github.com/Huckcity/xmloom) | Rust | ✅ |✅ | 🚀 | Available as a standalone CLI binary, Python wheel, and Node/WASM package.
 | [Mustang project](https://github.com/ZUGFeRD/mustangproject) | Java | ✅ |✅ | 🐌 | |
 | [E-Invoice-EU-Validator]((https://github.com/gflohr/e-invoice-eu-validator)) | Java | ✅ |✅ | 🚲 | API wrapper around MustangProject |
 | [Practical Peppol validator](https://peppol.helger.com/public/locale-en_US/menuitem-validation-ws2) | Java | ✅&nbsp;<sup>3</sup> |✅ | 🚲 | Ask the author for setting the service up locally. |
