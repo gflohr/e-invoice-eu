@@ -1,4 +1,4 @@
-import Ajv2019, { type ValidateFunction } from 'ajv/dist/2019';
+import Ajv2019, { type ValidateFunction } from 'ajv/dist/2019.js';
 import type { ExpandObject } from 'xmlbuilder2/lib/interfaces';
 import type { EInvoiceFormat } from '../format/format.e-invoice-format.interface';
 import { FormatFactoryService } from '../format/format.factory.service';

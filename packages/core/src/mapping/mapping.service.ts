@@ -4,7 +4,7 @@ import Ajv2019, {
 	type JSONSchemaType,
 	type ValidateFunction,
 	ValidationError,
-} from 'ajv/dist/2019';
+} from 'ajv/dist/2019.js';
 import * as jsonpath from 'jsonpath-plus';
 import type { ExpandObject } from 'xmlbuilder2/lib/interfaces';
 import { FormatFactoryService } from '../format/format.factory.service';

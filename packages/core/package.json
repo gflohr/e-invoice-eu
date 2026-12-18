@@ -20,6 +20,13 @@
 	"main": "dist/e-invoice-eu.cjs.js",
 	"module": "dist/e-invoice-eu.esm.js",
 	"typings": "dist/index.d.ts",
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"import": "./dist/e-invoice-eu.esm.js",
+			"require": "./dist/e-invoice-eu.cjs.js"
+		}
+	},
 	"publishConfig": {
 		"access": "public"
 	},
@@ -33,7 +40,7 @@
 	"homepage": "https://github.com/gflohr/e-invoice-eu/tree/main/packages/core#readme",
 	"scripts": {
 		"prebuild": "node ./write-package.mjs >src/package.ts",
-		"build": "rimraf dist && rollup -c",
+		"build": "rimraf dist && rollup -c && tsc -p tsconfig.build.json --declaration --emitDeclarationOnly --outDir dist",
 		"check:clean": "../../check-clean",
 		"watch": "tsc --watch",
 		"typedoc": "typedoc src/index.ts && node patch-image.mjs",
