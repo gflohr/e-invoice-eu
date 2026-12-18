@@ -1,5 +1,13 @@
 # @e-invoice-eu/server
 
+## 3.5.0
+
+### Patch Changes
+
+- Updated dependencies [830e088]
+- Updated dependencies [ee99b3d]
+  - @e-invoice-eu/core@3.5.0
+
 ## 3.4.4
 
 ### Patch Changes
