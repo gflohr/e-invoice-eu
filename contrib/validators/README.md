@@ -38,7 +38,7 @@ If you haven't installed the Java interpreter in your `$PATH`, you can set
 the environment variable `$JAVA` to the location of the Java executable.
 Likewise. you can point the environment variable `$MUSTANG_CLI_JAR` to the
 location of the Mustangproject Jar file if it cannot be found at
-`contrib/factur-x/Mustang-CLI.jar`.
+`contrib/validators/factur-x/Mustang-CLI.jar`.
 
 *Important:* The MustangProject validator can only validate one invoice at a
 time. And because it takes a long time to start up, it is not suitable for
