@@ -135,7 +135,7 @@ The following list is in alphabetical order.
 | [FNFE Service Validator](https://services.fnfe-mpe.org/)                                  | ✅                   | ✅      | ❌                   | Registration required                                                             |
 | [Invowerk](https://invowerk.dev/en/tools/e-rechnung-pruefen)                              | ✅ | ✅ | ✅ | XRechnung checked with the KoSIT validator; web tool without an account, invoice not stored; API key from a free account (10 checks a day) |
 | [LightningPDF Factur-X/ZUGFeRD](https://lightningpdf.dev/tools/zugferd-validator) | ✅ | ❌ | ❌ | Max 5 MB, files are validated in memory and not stored. |
-| [LightningPDF PEPPOL](https://lightningpdf.dev/tools/zugferd-validator) | ❌ | ✅ | ✅ | Max 5 MB, files are validated in memory and not stored. |
+| [LightningPDF PEPPOL](https://lightningpdf.dev/tools/peppol-validator) | ❌ | ✅ | ✅ | Max 5 MB, files are validated in memory and not stored. |
 | [NormAPI](https://normapi.com/en/validator)                                               | ✅                   | ✅      | ✅                   | based on [KoSIT](#kosit-validator) validator                                      |
 | [Peppol Validator](https://peppolvalidator.com/)                                          | ✅&nbsp;<sup>1</sup> | ✅      | ✅                   |                                                                                   |
 | [portinvoice](https://www.portinvoice.com/)                                               | ✅                   | ✅      | ❌                   |                                                                                   |
