@@ -213,7 +213,7 @@ importers:
         version: 9.1.7
       js-yaml:
         specifier: ^5.6.0
-        version: 5.6.0
+        version: 5.6.1
       lint-staged:
         specifier: ^17.7.0
         version: 17.7.0
@@ -237,7 +237,7 @@ importers:
         version: 6.0.1
       js-yaml:
         specifier: ^5.6.0
-        version: 5.6.0
+        version: 5.6.1
       mime-types:
         specifier: ^3.0.2
         version: 3.0.2
@@ -307,7 +307,7 @@ importers:
         version: 8.20.0
       js-yaml:
         specifier: ^5.6.0
-        version: 5.6.0
+        version: 5.6.1
       rxjs:
         specifier: ^7.8.2
         version: 7.8.2
@@ -426,7 +426,7 @@ importers:
         version: 5.12.1
       js-yaml:
         specifier: ^5.6.0
-        version: 5.6.0
+        version: 5.6.1
       json-schema-to-typescript:
         specifier: ^16.0.0
         version: 16.0.0
@@ -549,7 +549,7 @@ importers:
         version: 5.114.1(cssnano@7.1.9(postcss@8.5.35))(csso@5.0.5)(esbuild@0.28.1)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@4.1.0)(webpack-cli@7.3.3)
       webpack-cli:
         specifier: ^7.3.3
-        version: 7.3.3(js-yaml@5.6.0)(json5@2.2.3)(webpack@5.114.1)
+        version: 7.3.3(js-yaml@5.6.1)(json5@2.2.3)(webpack@5.114.1)
 
 packages:
 
@@ -3205,8 +3205,8 @@ packages:
     resolution: {integrity: sha512-paNr4LFIFPjeeSmwNYdrb8FafLLG/Cr2Af3GjbsHJ5CxIjH4r0c2emlmRdAtpPAieP1gRVzk6buBbVP5gBMGAg==}
     hasBin: true
 
-  js-yaml@5.6.0:
-    resolution: {integrity: sha512-fF1WnlbTX3gxmLf3gjj8qXnXFVMA1E7UcYQeUhI+FwyvAVE5kxaGqJWBIqBVyyxItIGfo3wU3xRzBJxR6iSG1g==}
+  js-yaml@5.6.1:
+    resolution: {integrity: sha512-4JvNA7WykflevZVCbqF7eXF6rlAf6MJnjaHtglP4ZL5IILblKtqDvlrQPoGZ9UayRXn+C8SRMCMj7YV7YJlPrw==}
     hasBin: true
 
   jsdom@31.3.0:
@@ -7251,7 +7251,7 @@ snapshots:
     dependencies:
       argparse: 3.0.3
 
-  js-yaml@5.6.0:
+  js-yaml@5.6.1:
     dependencies:
       argparse: 3.0.3
 
@@ -7294,7 +7294,7 @@ snapshots:
       '@apidevtools/json-schema-ref-parser': 11.9.3
       '@types/json-schema': 7.0.15
       '@types/lodash': 4.17.25
-      js-yaml: 5.6.0
+      js-yaml: 5.6.1
       lodash: 4.18.1
       minimist: 1.2.8
       prettier: 3.9.6
@@ -8708,7 +8708,7 @@ snapshots:
 
   webidl-conversions@8.0.1: {}
 
-  webpack-cli@7.3.3(js-yaml@5.6.0)(json5@2.2.3)(webpack@5.114.1):
+  webpack-cli@7.3.3(js-yaml@5.6.1)(json5@2.2.3)(webpack@5.114.1):
     dependencies:
       '@discoveryjs/json-ext': 1.1.0
       commander: 14.0.3
@@ -8718,7 +8718,7 @@ snapshots:
       webpack: 5.114.1(cssnano@7.1.9(postcss@8.5.35))(csso@5.0.5)(esbuild@0.28.1)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@4.1.0)(webpack-cli@7.3.3)
       webpack-merge: 6.0.1
     optionalDependencies:
-      js-yaml: 5.6.0
+      js-yaml: 5.6.1
       json5: 2.2.3
 
   webpack-merge@6.0.1:
@@ -8748,7 +8748,7 @@ snapshots:
       watchpack: 2.8.1
       webpack-sources: 3.8.0
     optionalDependencies:
-      webpack-cli: 7.3.3(js-yaml@5.6.0)(json5@2.2.3)(webpack@5.114.1)
+      webpack-cli: 7.3.3(js-yaml@5.6.1)(json5@2.2.3)(webpack@5.114.1)
     transitivePeerDependencies:
       - '@minify-html/node'
       - '@napi-rs/image'
