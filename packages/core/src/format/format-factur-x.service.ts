@@ -25,12 +25,7 @@ import {
 } from './format-cii.service';
 
 type FacturXConformanceLevel =
-	| 'MINIMUM'
-	| 'BASIC WL'
-	| 'BASIC'
-	| 'EN 16931'
-	| 'EXTENDED'
-	| 'XRECHNUNG';
+	'MINIMUM' | 'BASIC WL' | 'BASIC' | 'EN 16931' | 'EXTENDED' | 'XRECHNUNG';
 
 type FacturXFilename = 'factur-x.xml' | 'xrechnung.xml';
 
@@ -388,7 +383,7 @@ export class FormatFacturXService
 	) {
 		const encoder = new TextEncoder();
 		const data = invoiceMeta.subject;
-		const subtle: SubtleCrypto = this.getCrypto(require);
+		const subtle: SubtleCrypto = this.getCrypto();
 		const hash = await subtle.digest('SHA-512', encoder.encode(data));
 		const hashArray = Array.from(new Uint8Array(hash));
 		const hashHex = hashArray
@@ -667,23 +662,12 @@ export class FormatFacturXService
 		}
 	}
 
-	// biome-ignore lint/complexity/noBannedTypes: todo
-	private getCrypto(customRequire?: Function): SubtleCrypto {
+	private getCrypto(): SubtleCrypto {
 		if (typeof window !== 'undefined' && window.crypto?.subtle) {
 			return window.crypto.subtle;
 		}
 		if (typeof globalThis !== 'undefined' && globalThis.crypto?.subtle) {
 			return globalThis.crypto.subtle;
-		}
-		if (typeof customRequire === 'function') {
-			try {
-				const { webcrypto } = customRequire('crypto');
-				return webcrypto.subtle;
-			} catch {
-				throw new Error(
-					'Web Crypto API is not available in this environment.',
-				);
-			}
 		}
 		throw new Error('Web Crypto API is not available.');
 	}
