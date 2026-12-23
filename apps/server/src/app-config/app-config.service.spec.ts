@@ -1,6 +1,10 @@
 import { Test, TestingModule } from '@nestjs/testing';
-import { beforeEach, describe, expect, it } from 'vitest';
+import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { AppConfigService } from './app-config.service';
+
+vi.mock('@e-invoice-eu/core', () => ({
+	guessLibreOfficePath: () => '/guessed/soffice',
+}));
 
 describe('AppConfigService', () => {
 	let service: AppConfigService;
@@ -44,6 +48,25 @@ describe('AppConfigService', () => {
 		expect(programs).toEqual({
 			libreOffice: '/usr/bin/libreoffice',
 		});
+	});
+
+	it('should guess the LibreOffice path when it is not configured', () => {
+		expect(AppConfigService.loadConfig({}).programs.libreOffice).toBe(
+			'/guessed/soffice',
+		);
+	});
+
+	it('should honour both LibreOffice environment variables in order', () => {
+		expect(
+			AppConfigService.loadConfig({ LIBREOFFICE: '/alias/soffice' })
+				.programs.libreOffice,
+		).toBe('/alias/soffice');
+		expect(
+			AppConfigService.loadConfig({
+				LIBRE_OFFICE: '/configured/soffice',
+				LIBREOFFICE: '/alias/soffice',
+			}).programs.libreOffice,
+		).toBe('/configured/soffice');
 	});
 
 	it('should return the correct uploads configuration', () => {

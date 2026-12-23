@@ -1,3 +1,4 @@
+import { guessLibreOfficePath } from '@e-invoice-eu/core';
 import { Injectable } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
 
@@ -16,7 +17,9 @@ export class AppConfigService extends ConfigService<AppConfig> {
 			},
 			programs: {
 				libreOffice:
-					env.LIBRE_OFFICE ?? env.LIBREOFFICE ?? 'libreoffice',
+					env.LIBRE_OFFICE ??
+					env.LIBREOFFICE ??
+					guessLibreOfficePath(),
 			},
 			uploads: {
 				maxAttachments: parseInt(env.MAX_ATTACHMENTS ?? '5', 10) || 5,

@@ -326,8 +326,10 @@ C:\Program Files\LibreOffice\program\soffice.exe
 
 <!--/qgoda-no-xgettext-->
 
-If the location of the LibreOffice executable is not configured, it is searched
-in `$PATH`.
+If the location of the LibreOffice executable is not configured, the paths
+shown above are used by default on macOS and Windows. On other systems,
+`libreoffice` and then `soffice` are searched for in `$PATH`. If neither is
+found, the default is `libreoffice`.
 
 <!--qgoda-no-xgettext-->
 

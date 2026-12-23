@@ -1,9 +1,10 @@
+import { guessLibreOfficePath } from '@e-invoice-eu/core';
 import { beforeEach, describe, expect, it, type Mock, vi } from 'vitest';
 import yargs from 'yargs';
 
 import { coerceOptions } from '../optspec';
 import { Package } from '../package';
-import { guessLibreOfficePath, Invoice } from './invoice';
+import { Invoice } from './invoice';
 
 vi.mock('../optspec');
 vi.mock('../package');
