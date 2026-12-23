@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 import { type ErrorObject, ValidationError } from 'ajv/dist/2019.js';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { ValidationService } from '../validation/validation.service';
@@ -42,6 +43,36 @@ describe('InvoiceService', () => {
 		);
 
 		validateSpy.mockRestore();
+	});
+
+	it('should fill in omitted mandatory fixed values', async () => {
+		const input: Invoice = JSON.parse(
+			readFileSync('../../contrib/data/default-invoice.json', 'utf8'),
+		);
+		const invoice = input['ubl:Invoice'];
+		const line = invoice['cac:InvoiceLine'][0];
+		line['cac:DocumentReference'] = {
+			'cbc:ID': 'reference',
+			'cbc:DocumentTypeCode': '130',
+		};
+		line['cac:Price']['cac:AllowanceCharge'] = {
+			'cbc:Amount': '1',
+			'cbc:Amount@currencyID': 'EUR',
+			'cbc:ChargeIndicator': 'false',
+		};
+		const options = { format: 'UBL', lang: 'en-us' };
+		const expected = await service.generate(input, options);
+
+		delete invoice['cac:AccountingCustomerParty']['cac:Party'][
+			'cac:PartyTaxScheme'
+		]!['cac:TaxScheme'];
+		delete line['cac:Item']['cac:ClassifiedTaxCategory']!['cac:TaxScheme']![
+			'cbc:ID'
+		];
+		delete line['cac:DocumentReference']['cbc:DocumentTypeCode'];
+		delete line['cac:Price']['cac:AllowanceCharge']['cbc:ChargeIndicator'];
+
+		expect(await service.generate(input, options)).toBe(expected);
 	});
 
 	it('should reject invalid input data', async () => {
