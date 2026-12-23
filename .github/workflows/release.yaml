@@ -99,6 +99,8 @@ jobs:
   publish:
     needs: pack
     runs-on: ubuntu-latest
+    outputs:
+      published: ${{ steps.publish.outputs.published }}
     permissions:
       contents: write
       id-token: write
@@ -153,3 +155,12 @@ jobs:
           else
             echo "No server package published in this release step."
           fi
+
+  publish-docs:
+    needs: publish
+    if: needs.publish.outputs.published == 'true'
+    permissions:
+      contents: write
+    uses: ./.github/workflows/qgoda.yaml
+    with:
+      publish: true
