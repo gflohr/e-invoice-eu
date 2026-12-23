@@ -167,6 +167,7 @@ Other solutions are:
 | Name | Language | Factur-X/ZUGFeRD | UBL/CII | Speed&nbsp;<sup>1</sup> | Remarks |
 | ---- | -------- | ---------------- | ------- | ----- | ------- |
 | [Conformo](https://github.com/arsalmurad/conformo) | JavaScript | ✅&nbsp;<sup>2</sup> | ✅ | 🚀 | Runs the EN 16931, XRechnung, and Peppol Schematron rules in plain JavaScript, in Node 20+ or in the browser, without Java. XSD validation runs in Node 20+ only. It reads the syntax (CII or UBL) and the profile from the document and lists which rule sets it ran, with their versions. For a Factur-X/ZUGFeRD PDF it validates the embedded XML. |
+| [@attestwire/en16931](https://github.com/attestwire/en16931) | JavaScript | ❌ | UBL only | — | Free local CLI for Node.js 20+. Can compare the buyer’s electronic address with independently confirmed buyer details, see the [worked example](https://attestwire.com/guides/peppol-identifiers#buyer-check). This comparison cannot verify ownership, delivery or acceptance. |
 | [xmloom](https://github.com/Huckcity/xmloom) | Rust | ✅ |✅ | 🚀 | Available as a standalone CLI binary, Python wheel, and Node/WASM package.
 | <span id="mustang-project"></span>[Mustang project](https://github.com/ZUGFeRD/mustangproject) | Java | ✅ |✅ | 🐌 | |
 | [E-Invoice-EU-Validator](https://github.com/gflohr/e-invoice-eu-validator) | Java | ✅ |✅ | 🚲 | API wrapper around [MustangProject](#mustang-project) |
