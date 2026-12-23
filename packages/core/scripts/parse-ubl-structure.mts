@@ -656,7 +656,10 @@ function processNode(node: Element): JSONSchemaType<object> {
 
 		children.forEach(child => {
 			properties[child.Term] = processNode(child);
-			if (parseCardinality(child.cardinality).min === 1) {
+			if (
+				parseCardinality(child.cardinality).min === 1 &&
+				properties[child.Term].default === undefined
+			) {
 				required.push(child.Term);
 			}
 			if (child.Term === 'cbc:Note' && !cbcNoteSeen) {
@@ -674,6 +677,28 @@ function processNode(node: Element): JSONSchemaType<object> {
 
 		if (required.length) {
 			schema.required = required;
+		}
+	}
+
+	// Optional fields such as the document type of supporting documents
+	// must remain absent by default. Format identifiers are filled separately.
+	if (min === 1 && max === 1) {
+		if (
+			node.Term !== 'cbc:CustomizationID' &&
+			node.Term !== 'cbc:ProfileID'
+		) {
+			const value = node.fixed ?? node.default;
+			if (value !== undefined) {
+				schema.default = String(value);
+			}
+		}
+		if (
+			children?.length &&
+			children.every(
+				child => schema.properties[child.Term].default !== undefined,
+			)
+		) {
+			schema.default = {};
 		}
 	}
 

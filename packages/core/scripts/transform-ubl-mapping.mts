@@ -77,6 +77,9 @@ fs.writeFileSync(
 );
 
 function transformSchema(schema: JSONSchemaType<unknown>): void {
+	// Invoice defaults are applied after mapping, when empty spreadsheet
+	// groups have been removed.
+	delete schema.default;
 	// Transform properties if they exist
 	if (schema.properties) {
 		for (let [key, value] of Object.entries(schema.properties)) {
@@ -94,11 +97,7 @@ function transformSchema(schema: JSONSchemaType<unknown>): void {
 
 			// Update type and references.
 			if (valueObject.type === 'string' || valueObject.$ref) {
-				const defaultValue = schema.properties[key].default;
 				schema.properties[key] = { $ref: '#/$defs/valueRef' };
-				if (typeof defaultValue !== 'undefined') {
-					schema.properties[key].default = defaultValue;
-				}
 			} else if (valueObject.type === 'array') {
 				// Convert array to object
 				const newObject: Record<string, JSONSchemaType<object>> = {

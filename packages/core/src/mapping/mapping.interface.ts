@@ -285,10 +285,10 @@ export interface COUNTRY1 {
 }
 export interface PARTYVATIDENTIFIER {
 	'cbc:CompanyID': ValueRef;
-	'cac:TaxScheme': TAXSCHEME1;
+	'cac:TaxScheme'?: TAXSCHEME1;
 }
 export interface TAXSCHEME1 {
-	'cbc:ID': ValueRef;
+	'cbc:ID'?: ValueRef;
 }
 export interface PARTYLEGALENTITY1 {
 	'cbc:RegistrationName': ValueRef;
@@ -357,10 +357,10 @@ export interface COUNTRY2 {
 }
 export interface PARTYVATIDENTIFIER1 {
 	'cbc:CompanyID': ValueRef;
-	'cac:TaxScheme': TAXSCHEME2;
+	'cac:TaxScheme'?: TAXSCHEME2;
 }
 export interface TAXSCHEME2 {
-	'cbc:ID': ValueRef;
+	'cbc:ID'?: ValueRef;
 }
 /**
  * A group of business terms providing information about where and when the goods and services invoiced are delivered.
@@ -438,20 +438,20 @@ export interface PAYMENTTERMS {
 export interface TAXCATEGORY {
 	'cbc:ID': ValueRef;
 	'cbc:Percent'?: ValueRef;
-	'cac:TaxScheme': TAXSCHEME3;
+	'cac:TaxScheme'?: TAXSCHEME3;
 }
 export interface TAXSCHEME3 {
-	'cbc:ID': ValueRef;
+	'cbc:ID'?: ValueRef;
 }
 export interface VATCATEGORY {
 	'cbc:ID': ValueRef;
 	'cbc:Percent'?: ValueRef;
 	'cbc:TaxExemptionReasonCode'?: ValueRef;
 	'cbc:TaxExemptionReason'?: ValueRef;
-	'cac:TaxScheme': TAXSCHEME4;
+	'cac:TaxScheme'?: TAXSCHEME4;
 }
 export interface TAXSCHEME4 {
-	'cbc:ID': ValueRef;
+	'cbc:ID'?: ValueRef;
 }
 /**
  * A group of business terms providing the monetary totals for the Invoice.
@@ -489,7 +489,7 @@ export interface ORDERLINEREFERENCE {
 export interface LINEOBJECTIDENTIFIER {
 	'cbc:ID': ValueRef;
 	'cbc:ID@schemeID'?: ValueRef;
-	'cbc:DocumentTypeCode': ValueRef;
+	'cbc:DocumentTypeCode'?: ValueRef;
 }
 /**
  * A group of business terms providing information about the goods and services invoiced.
@@ -535,10 +535,10 @@ export interface ORIGINCOUNTRY {
 export interface LINEVATINFORMATION {
 	'cbc:ID': ValueRef;
 	'cbc:Percent'?: ValueRef;
-	'cac:TaxScheme': TAXSCHEME5;
+	'cac:TaxScheme'?: TAXSCHEME5;
 }
 export interface TAXSCHEME5 {
-	'cbc:ID': ValueRef;
+	'cbc:ID'?: ValueRef;
 }
 /**
  * A group of business terms providing information about the price applied for the goods and services invoiced on the Invoice line.
@@ -552,7 +552,7 @@ export interface PRICEDETAILS {
 	'cac:AllowanceCharge'?: ALLOWANCE;
 }
 export interface ALLOWANCE {
-	'cbc:ChargeIndicator': ValueRef;
+	'cbc:ChargeIndicator'?: ValueRef;
 	'cbc:Amount': ValueRef;
 	'cbc:Amount@currencyID'?: ValueRef;
 	'cbc:BaseAmount'?: ValueRef;
