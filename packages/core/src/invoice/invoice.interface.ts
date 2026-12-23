@@ -12425,13 +12425,13 @@ export interface COUNTRY1 {
 }
 export interface PARTYVATIDENTIFIER {
 	'cbc:CompanyID': BuyerVATIdentifier;
-	'cac:TaxScheme': TAXSCHEME1;
+	'cac:TaxScheme'?: TAXSCHEME1;
 }
 export interface TAXSCHEME1 {
 	/**
 	 * Mandatory element. Use “VAT”
 	 */
-	'cbc:ID': string;
+	'cbc:ID'?: string;
 }
 export interface PARTYLEGALENTITY1 {
 	'cbc:RegistrationName': BuyerName;
@@ -12500,13 +12500,13 @@ export interface COUNTRY2 {
 }
 export interface PARTYVATIDENTIFIER1 {
 	'cbc:CompanyID': SellerTaxRepresentativeVATIdentifier;
-	'cac:TaxScheme': TAXSCHEME2;
+	'cac:TaxScheme'?: TAXSCHEME2;
 }
 export interface TAXSCHEME2 {
 	/**
 	 * Mandatory element. Use “VAT”
 	 */
-	'cbc:ID': string;
+	'cbc:ID'?: string;
 }
 /**
  * A group of business terms providing information about where and when the goods and services invoiced are delivered.
@@ -12981,13 +12981,13 @@ export interface DOCUMENTLEVELALLOWANCESANDCHARGES {
 export interface TAXCATEGORY {
 	'cbc:ID': DocumentLevelAllowanceOrChargeVATCategoryCode;
 	'cbc:Percent'?: DocumentLevelAllowanceOrChargeVATRate;
-	'cac:TaxScheme': TAXSCHEME3;
+	'cac:TaxScheme'?: TAXSCHEME3;
 }
 export interface TAXSCHEME3 {
 	/**
 	 * Mandatory element. Use “VAT”
 	 */
-	'cbc:ID': string;
+	'cbc:ID'?: string;
 }
 /**
  * When tax currency code is provided, two instances of the tax total must be present, but only one with tax subtotal.
@@ -13559,13 +13559,13 @@ export interface VATCATEGORY {
 	'cbc:Percent'?: VATCategoryRate;
 	'cbc:TaxExemptionReasonCode'?: VATExemptionReasonCode;
 	'cbc:TaxExemptionReason'?: VATExemptionReasonText;
-	'cac:TaxScheme': TAXSCHEME4;
+	'cac:TaxScheme'?: TAXSCHEME4;
 }
 export interface TAXSCHEME4 {
 	/**
 	 * Mandatory element. Use “VAT”
 	 */
-	'cbc:ID': string;
+	'cbc:ID'?: string;
 }
 /**
  * A group of business terms providing the monetary totals for the Invoice.
@@ -15260,7 +15260,7 @@ export interface ORDERLINEREFERENCE {
 export interface LINEOBJECTIDENTIFIER {
 	'cbc:ID': InvoiceLineObjectIdentifier;
 	'cbc:ID@schemeID'?: InvoiceLineObjectIdentifierIdentificationSchemeIdentifier;
-	'cbc:DocumentTypeCode': DocumentTypeCode1;
+	'cbc:DocumentTypeCode'?: DocumentTypeCode1;
 }
 /**
  * A group of business terms providing information about allowances or charges applicable to the individual Invoice line.
@@ -15683,13 +15683,13 @@ export interface COMMODITYCLASSIFICATION {
 export interface LINEVATINFORMATION {
 	'cbc:ID': InvoicedItemVATCategoryCode;
 	'cbc:Percent'?: InvoicedItemVATRate;
-	'cac:TaxScheme': TAXSCHEME5;
+	'cac:TaxScheme'?: TAXSCHEME5;
 }
 export interface TAXSCHEME5 {
 	/**
 	 * Mandatory element. Use “VAT”
 	 */
-	'cbc:ID': string;
+	'cbc:ID'?: string;
 }
 /**
  * A group of business terms providing information about properties of the goods and services invoiced.
@@ -15896,7 +15896,7 @@ export interface ALLOWANCE {
 	/**
 	 * Mandatory element. Value must be “false”
 	 */
-	'cbc:ChargeIndicator': string;
+	'cbc:ChargeIndicator'?: string;
 	'cbc:Amount': ItemPriceDiscount;
 	/**
 	 * Mandatory attribute. Use BT-5

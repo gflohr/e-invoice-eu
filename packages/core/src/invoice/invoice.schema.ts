@@ -787,15 +787,13 @@ export const invoiceSchema: JSONSchemaType<Invoice> = {
 													type: 'string',
 													description:
 														'Mandatory element. Use “VAT”',
+													default: 'VAT',
 												},
 											},
-											required: ['cbc:ID'],
+											default: {},
 										},
 									},
-									required: [
-										'cbc:CompanyID',
-										'cac:TaxScheme',
-									],
+									required: ['cbc:CompanyID'],
 								},
 								'cac:PartyLegalEntity': {
 									type: 'object',
@@ -1058,12 +1056,13 @@ export const invoiceSchema: JSONSchemaType<Invoice> = {
 											type: 'string',
 											description:
 												'Mandatory element. Use “VAT”',
+											default: 'VAT',
 										},
 									},
-									required: ['cbc:ID'],
+									default: {},
 								},
 							},
-							required: ['cbc:CompanyID', 'cac:TaxScheme'],
+							required: ['cbc:CompanyID'],
 						},
 					},
 					required: [
@@ -1437,12 +1436,13 @@ export const invoiceSchema: JSONSchemaType<Invoice> = {
 												type: 'string',
 												description:
 													'Mandatory element. Use “VAT”',
+												default: 'VAT',
 											},
 										},
-										required: ['cbc:ID'],
+										default: {},
 									},
 								},
-								required: ['cbc:ID', 'cac:TaxScheme'],
+								required: ['cbc:ID'],
 							},
 						},
 						required: [
@@ -1552,15 +1552,13 @@ export const invoiceSchema: JSONSchemaType<Invoice> = {
 															type: 'string',
 															description:
 																'Mandatory element. Use “VAT”',
+															default: 'VAT',
 														},
 													},
-													required: ['cbc:ID'],
+													default: {},
 												},
 											},
-											required: [
-												'cbc:ID',
-												'cac:TaxScheme',
-											],
+											required: ['cbc:ID'],
 										},
 									},
 									required: [
@@ -1848,9 +1846,10 @@ export const invoiceSchema: JSONSchemaType<Invoice> = {
 										title: 'Document type code',
 										description:
 											'Code "130" MUST be used to indicate an invoice object reference. Not used for other additional documents\nBusiness terms: BT-128',
+										default: '130',
 									},
 								},
-								required: ['cbc:ID', 'cbc:DocumentTypeCode'],
+								required: ['cbc:ID'],
 								dependentRequired: {
 									'cbc:ID@schemeID': ['cbc:ID'],
 								},
@@ -2099,12 +2098,13 @@ export const invoiceSchema: JSONSchemaType<Invoice> = {
 														type: 'string',
 														description:
 															'Mandatory element. Use “VAT”',
+														default: 'VAT',
 													},
 												},
-												required: ['cbc:ID'],
+												default: {},
 											},
 										},
-										required: ['cbc:ID', 'cac:TaxScheme'],
+										required: ['cbc:ID'],
 									},
 									'cac:AdditionalItemProperty': {
 										type: 'array',
@@ -2178,6 +2178,7 @@ export const invoiceSchema: JSONSchemaType<Invoice> = {
 												type: 'string',
 												description:
 													'Mandatory element. Value must be “false”',
+												default: 'false',
 											},
 											'cbc:Amount': {
 												$ref: '#/$defs/dataTypes/UnitPriceAmount',
@@ -2204,10 +2205,7 @@ export const invoiceSchema: JSONSchemaType<Invoice> = {
 													'Mandatory attribute. Use BT-5',
 											},
 										},
-										required: [
-											'cbc:ChargeIndicator',
-											'cbc:Amount',
-										],
+										required: ['cbc:Amount'],
 										dependentRequired: {
 											'cbc:Amount': [
 												'cbc:Amount@currencyID',

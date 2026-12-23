@@ -566,13 +566,9 @@ export const mappingSchema: JSONSchemaType<Mapping> = {
 													$ref: '#/$defs/valueRef',
 												},
 											},
-											required: ['cbc:ID'],
 										},
 									},
-									required: [
-										'cbc:CompanyID',
-										'cac:TaxScheme',
-									],
+									required: ['cbc:CompanyID'],
 								},
 								'cac:PartyLegalEntity': {
 									type: 'object',
@@ -764,10 +760,9 @@ export const mappingSchema: JSONSchemaType<Mapping> = {
 											$ref: '#/$defs/valueRef',
 										},
 									},
-									required: ['cbc:ID'],
 								},
 							},
-							required: ['cbc:CompanyID', 'cac:TaxScheme'],
+							required: ['cbc:CompanyID'],
 						},
 					},
 					required: [
@@ -1027,10 +1022,9 @@ export const mappingSchema: JSONSchemaType<Mapping> = {
 											$ref: '#/$defs/valueRef',
 										},
 									},
-									required: ['cbc:ID'],
 								},
 							},
-							required: ['cbc:ID', 'cac:TaxScheme'],
+							required: ['cbc:ID'],
 						},
 					},
 					required: [
@@ -1103,10 +1097,9 @@ export const mappingSchema: JSONSchemaType<Mapping> = {
 													$ref: '#/$defs/valueRef',
 												},
 											},
-											required: ['cbc:ID'],
 										},
 									},
-									required: ['cbc:ID', 'cac:TaxScheme'],
+									required: ['cbc:ID'],
 								},
 							},
 							required: [
@@ -1306,7 +1299,7 @@ export const mappingSchema: JSONSchemaType<Mapping> = {
 									$ref: '#/$defs/valueRef',
 								},
 							},
-							required: ['cbc:ID', 'cbc:DocumentTypeCode'],
+							required: ['cbc:ID'],
 							dependentRequired: {
 								'cbc:ID@schemeID': ['cbc:ID'],
 							},
@@ -1467,10 +1460,9 @@ export const mappingSchema: JSONSchemaType<Mapping> = {
 													$ref: '#/$defs/valueRef',
 												},
 											},
-											required: ['cbc:ID'],
 										},
 									},
-									required: ['cbc:ID', 'cac:TaxScheme'],
+									required: ['cbc:ID'],
 								},
 								'cac:AdditionalItemProperty': {
 									type: 'object',
@@ -1531,10 +1523,7 @@ export const mappingSchema: JSONSchemaType<Mapping> = {
 											$ref: '#/$defs/valueRef',
 										},
 									},
-									required: [
-										'cbc:ChargeIndicator',
-										'cbc:Amount',
-									],
+									required: ['cbc:Amount'],
 									dependentRequired: {
 										'cbc:Amount': ['cbc:Amount@currencyID'],
 										'cbc:BaseAmount': [
