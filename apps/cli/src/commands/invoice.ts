@@ -1,5 +1,6 @@
 import {
 	type Invoice as CoreInvoice,
+	guessLibreOfficePath,
 	InvoiceService,
 	type InvoiceServiceOptions,
 	type Mapping,
@@ -7,11 +8,9 @@ import {
 } from '@e-invoice-eu/core';
 import { Textdomain } from '@esgettext/runtime';
 import type { ErrorObject } from 'ajv';
-import { accessSync, statSync } from 'fs';
 import * as fs from 'fs/promises';
 import * as yaml from 'js-yaml';
 import { lookup } from 'mime-types';
-import * as os from 'os';
 import * as path from 'path';
 import type { Arguments, Argv, InferredOptionTypes } from 'yargs';
 
@@ -21,42 +20,6 @@ import { Package } from '../package';
 import { safeStdoutBufferWrite, safeStdoutWrite } from '../safe-stdout-write';
 
 const gtx = Textdomain.getInstance('e-invoice-eu-cli');
-
-function findExecutable(command: string): string | null {
-	const paths = process.env.PATH?.split(path.delimiter) || [];
-
-	for (const dir of paths) {
-		const fullPath = path.join(dir, command);
-		try {
-			if (
-				statSync(fullPath).isFile() &&
-				accessSync(fullPath, fs.constants.X_OK) === undefined
-			) {
-				return fullPath;
-			}
-		} catch {
-			// Ignore errors (e.g., file doesn't exist or no access)
-		}
-	}
-
-	return null;
-}
-
-export function guessLibreOfficePath(): string {
-	const platform = os.platform();
-
-	if (platform === 'win32') {
-		return 'C:\\Program Files\\LibreOffice\\program\\soffice.exe';
-	} else if (platform === 'darwin') {
-		return '/Applications/LibreOffice.app/Contents/MacOS/soffice';
-	} else {
-		return (
-			findExecutable('libreoffice') ??
-			findExecutable('soffice') ??
-			'libreoffice'
-		);
-	}
-}
 
 const options: {
 	format: OptSpec;
