@@ -30,7 +30,7 @@ To receive extended information about a particular format, use the option
 
 <!--qgoda-no-xgettext-->
 [% FILTER $Highlight "language-sh" %]
-e-invoice-eu format --info=Factur-X-Extended:
+e-invoice-eu format --info=Factur-X-Extended
 [% END %]
 <!--/qgoda-no-xgettext-->
 
