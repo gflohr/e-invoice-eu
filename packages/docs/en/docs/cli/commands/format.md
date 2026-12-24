@@ -38,7 +38,7 @@ The output looks like this:
 
 <!--qgoda-no-xgettext-->
 [% FILTER $Highlight "language-sh" %]
-name: Factur-X-Extended
+name: factur-x-extended
 syntax: CII
 mimeType: application/pdf
 customizationID: urn:cen.eu:en16931:2017#conformant#urn:factur-x.eu:1p0:extended
