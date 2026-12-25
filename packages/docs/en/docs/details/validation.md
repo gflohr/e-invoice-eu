@@ -136,7 +136,7 @@ The following list is in alphabetical order.
 | [Invowerk](https://invowerk.dev/en/tools/e-rechnung-pruefen)                              | ✅ | ✅ | ✅ | XRechnung checked with the KoSIT validator; web tool without an account, invoice not stored; API key from a free account (10 checks a day) |
 | [LightningPDF Factur-X/ZUGFeRD](https://lightningpdf.dev/tools/zugferd-validator) | ✅ | ❌ | ❌ | Max 5 MB, files are validated in memory and not stored. |
 | [LightningPDF PEPPOL](https://lightningpdf.dev/tools/peppol-validator) | ❌ | ✅ | ✅ | Max 5 MB, files are validated in memory and not stored. |
-| [Liebreich Software](https://liebreichsoftware.com/tools/de/xrechnung-zugferd-pruefen/) | ✅ | ✅ | ✅ | based on [KoSIT](#kosit-validator) v1.6.3 (XRechnung 3.0.2 & ZUGFeRD 2.3); German web UI without registration; processed in RAM in Germany, no file storage; also offline CLI and GitHub Action |
+| [Liebreich Software](https://liebreichsoftware.com/tools/de/xrechnung-zugferd-pruefen/) | ✅ | ✅ | ✅ | based on [KoSIT](#kosit-validator) v1.6.3 (XRechnung 3.0.2 & ZUGFeRD 2.3); German web UI without registration; processed in RAM in Germany, no file storage; also offline pre-check CLI and GitHub Action |
 | [NormAPI](https://normapi.com/en/validator)                                               | ✅                   | ✅      | ✅                   | based on [KoSIT](#kosit-validator) validator                                      |
 | [Peppol Validator](https://peppolvalidator.com/)                                          | ✅&nbsp;<sup>1</sup> | ✅      | ✅                   |                                                                                   |
 | [portinvoice](https://www.portinvoice.com/)                                               | ✅                   | ✅      | ❌                   |                                                                                   |
@@ -173,7 +173,7 @@ Other solutions are:
 | [E-Invoice-EU-Validator](https://github.com/gflohr/e-invoice-eu-validator) | Java | ✅ |✅ | 🚲 | API wrapper around [MustangProject](#mustang-project) |
 | [Practical Peppol validator](https://peppol.helger.com/public/locale-en_US/menuitem-validation-ws2) | Java | ✅&nbsp;<sup>3</sup> |✅ | 🚲 | Ask the author for setting the service up locally. |
 | <span id="kosit-validator"></span>[KoSIT validator](https://github.com/itplr-kosit/validator)&nbsp;<sup>4</sup> | Java | ✅&nbsp;<sup>3</sup> |✅ | 🚲 | [KoSIT](https://www.xoev.de) is the German "Koordinierungsstelle für IT-Standards". |
-| [xrechnung-cli](https://github.com/Liebreich-Software/xrechnung-cli) | JavaScript | ✅ | ✅ | 🚀 | Zero-dependency MIT CLI for XRechnung 3.0.2 (UBL/CII) and ZUGFeRD 2.3 PDFs with SARIF 2.1.0 and JUnit XML output. |
+| [xrechnung-cli](https://github.com/Liebreich-Software/xrechnung-cli) | JavaScript | ✅ | ✅ | 🚀 | Zero-dependency MIT offline pre-check CLI (partial validator for selected XRechnung 3.0.2 / ZUGFeRD 2.3 structural, math, and Leitweg-ID rules with SARIF 2.1.0 and JUnit XML output; use a full [KoSIT](#kosit-validator) or [MustangProject](#mustang-project) validator for full EN 16931 conformance). |
 
 <sup>1</sup> The speed refers to the performance for batch validation of multiple invoices. Software that offers an API server can do that significantly faster.<br />
 <sup>2</sup> For Minimum, Basic WL and Extended it checks the XSD only, not the Factur-X Schematron.<br />
