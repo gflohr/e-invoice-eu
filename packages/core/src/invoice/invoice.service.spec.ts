@@ -166,5 +166,214 @@ describe('InvoiceService', () => {
 				expect(xml).toMatchSnapshot();
 			});
 		});
+
+		describe('#706 BT-34 and BT-49 optional in EN 16931 UBL formats', () => {
+			function createMinimalInvoice(): Invoice {
+				return {
+					'ubl:Invoice': {
+						'cbc:ID': 'INV-706',
+						'cbc:IssueDate': '2026-12-26',
+						'cbc:InvoiceTypeCode': '380',
+						'cbc:DocumentCurrencyCode': 'EUR',
+						'cac:AccountingSupplierParty': {
+							'cac:Party': {
+								'cac:PostalAddress': {
+									'cac:Country': {
+										'cbc:IdentificationCode': 'DE',
+									},
+								},
+								'cac:PartyLegalEntity': {
+									'cbc:RegistrationName': 'Seller GmbH',
+								},
+							},
+						},
+						'cac:AccountingCustomerParty': {
+							'cac:Party': {
+								'cac:PostalAddress': {
+									'cac:Country': {
+										'cbc:IdentificationCode': 'RO',
+									},
+								},
+								'cac:PartyLegalEntity': {
+									'cbc:RegistrationName': 'Buyer SRL',
+								},
+							},
+						},
+						'cac:TaxTotal': [
+							{
+								'cbc:TaxAmount': '19.00',
+								'cbc:TaxAmount@currencyID': 'EUR',
+								'cac:TaxSubtotal': [
+									{
+										'cbc:TaxableAmount': '100.00',
+										'cbc:TaxableAmount@currencyID': 'EUR',
+										'cbc:TaxAmount': '19.00',
+										'cbc:TaxAmount@currencyID': 'EUR',
+										'cac:TaxCategory': {
+											'cbc:ID': 'S',
+											'cbc:Percent': '19',
+											'cac:TaxScheme': {
+												'cbc:ID': 'VAT',
+											},
+										},
+									},
+								],
+							},
+						],
+						'cac:LegalMonetaryTotal': {
+							'cbc:LineExtensionAmount': '100.00',
+							'cbc:LineExtensionAmount@currencyID': 'EUR',
+							'cbc:TaxExclusiveAmount': '100.00',
+							'cbc:TaxExclusiveAmount@currencyID': 'EUR',
+							'cbc:TaxInclusiveAmount': '119.00',
+							'cbc:TaxInclusiveAmount@currencyID': 'EUR',
+							'cbc:PayableAmount': '119.00',
+							'cbc:PayableAmount@currencyID': 'EUR',
+						},
+						'cac:InvoiceLine': [
+							{
+								'cbc:ID': '1',
+								'cbc:InvoicedQuantity': '1',
+								'cbc:InvoicedQuantity@unitCode': 'C62',
+								'cbc:LineExtensionAmount': '100.00',
+								'cbc:LineExtensionAmount@currencyID': 'EUR',
+								'cac:Item': {
+									'cbc:Name': 'Consulting',
+									'cac:ClassifiedTaxCategory': {
+										'cbc:ID': 'S',
+										'cbc:Percent': '19',
+										'cac:TaxScheme': {
+											'cbc:ID': 'VAT',
+										},
+									},
+								},
+								'cac:Price': {
+									'cbc:PriceAmount': '100.00',
+									'cbc:PriceAmount@currencyID': 'EUR',
+								},
+							},
+						],
+					},
+				};
+			}
+
+			it('should accept UBL invoices without seller or buyer cbc:EndpointID', async () => {
+				const xml = await service.generate(createMinimalInvoice(), {
+					format: 'UBL',
+					lang: 'en',
+				});
+				expect(xml).toContain(
+					'<cbc:CustomizationID>urn:cen.eu:en16931:2017</cbc:CustomizationID>',
+				);
+				expect(xml).not.toContain('cbc:EndpointID');
+			});
+
+			it('should accept CIUS-RO-UBL invoices without seller or buyer cbc:EndpointID', async () => {
+				const xml = await service.generate(createMinimalInvoice(), {
+					format: 'CIUS-RO-UBL',
+					lang: 'en',
+				});
+				expect(xml).toContain(
+					'<cbc:CustomizationID>urn:cen.eu:en16931:2017#compliant#urn:efactura.mfinante.ro:CIUS-RO:1.0.1</cbc:CustomizationID>',
+				);
+				expect(xml).not.toContain('cbc:EndpointID');
+			});
+
+			it('should accept UBL invoices with only one party providing cbc:EndpointID', async () => {
+				const sellerOnly = createMinimalInvoice();
+				sellerOnly['ubl:Invoice']['cac:AccountingSupplierParty'][
+					'cac:Party'
+				]['cbc:EndpointID'] = 'seller@example.com';
+				sellerOnly['ubl:Invoice']['cac:AccountingSupplierParty'][
+					'cac:Party'
+				]['cbc:EndpointID@schemeID'] = 'EM';
+
+				const sellerXml = await service.generate(sellerOnly, {
+					format: 'UBL',
+					lang: 'en',
+				});
+				expect(sellerXml).toContain(
+					'<cbc:EndpointID schemeID="EM">seller@example.com</cbc:EndpointID>',
+				);
+
+				const buyerOnly = createMinimalInvoice();
+				buyerOnly['ubl:Invoice']['cac:AccountingCustomerParty'][
+					'cac:Party'
+				]['cbc:EndpointID'] = 'buyer@example.com';
+				buyerOnly['ubl:Invoice']['cac:AccountingCustomerParty'][
+					'cac:Party'
+				]['cbc:EndpointID@schemeID'] = 'EM';
+
+				const buyerXml = await service.generate(buyerOnly, {
+					format: 'UBL',
+					lang: 'en',
+				});
+				expect(buyerXml).toContain(
+					'<cbc:EndpointID schemeID="EM">buyer@example.com</cbc:EndpointID>',
+				);
+			});
+
+			it('should still require cbc:EndpointID@schemeID when cbc:EndpointID is provided in UBL', async () => {
+				const invoice = createMinimalInvoice();
+				invoice['ubl:Invoice']['cac:AccountingSupplierParty'][
+					'cac:Party'
+				]['cbc:EndpointID'] = 'seller@example.com';
+
+				await expect(
+					service.generate(invoice, { format: 'UBL', lang: 'en' }),
+				).rejects.toBeInstanceOf(ValidationError);
+			});
+
+			it('should still require both BT-34 and BT-49 for XRECHNUNG-UBL', async () => {
+				await expect(
+					service.generate(createMinimalInvoice(), {
+						format: 'XRECHNUNG-UBL',
+						lang: 'en',
+					}),
+				).rejects.toBeInstanceOf(ValidationError);
+
+				const sellerOnly = createMinimalInvoice();
+				sellerOnly['ubl:Invoice']['cac:AccountingSupplierParty'][
+					'cac:Party'
+				]['cbc:EndpointID'] = 'seller@example.com';
+				sellerOnly['ubl:Invoice']['cac:AccountingSupplierParty'][
+					'cac:Party'
+				]['cbc:EndpointID@schemeID'] = 'EM';
+
+				await expect(
+					service.generate(sellerOnly, {
+						format: 'XRECHNUNG-UBL',
+						lang: 'en',
+					}),
+				).rejects.toBeInstanceOf(ValidationError);
+
+				const withBoth = sellerOnly;
+				withBoth['ubl:Invoice']['cac:AccountingCustomerParty'][
+					'cac:Party'
+				]['cbc:EndpointID'] = 'buyer@example.com';
+				withBoth['ubl:Invoice']['cac:AccountingCustomerParty'][
+					'cac:Party'
+				]['cbc:EndpointID@schemeID'] = 'EM';
+
+				const xml = await service.generate(withBoth, {
+					format: 'XRECHNUNG-UBL',
+					lang: 'en',
+				});
+				expect(xml).toContain(
+					'<cbc:EndpointID schemeID="EM">seller@example.com</cbc:EndpointID>',
+				);
+				expect(xml).toContain(
+					'<cbc:EndpointID schemeID="EM">buyer@example.com</cbc:EndpointID>',
+				);
+			});
+
+			it('should continue to accept CII invoices without cbc:EndpointID', async () => {
+				const xml = await service.generate(createMinimalInvoice(), {
+					format: 'CII',
+					lang: 'en',
+				});
+				expect(xml).toContain('<rsm:CrossIndustryInvoice');
+			});
+		});
 	});
 });

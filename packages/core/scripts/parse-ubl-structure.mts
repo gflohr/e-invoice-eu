@@ -330,9 +330,12 @@ function patchSchemaForEAS(schema: JSONSchemaType<object>) {
 }
 
 function patchSchemaForEndpointID(schema: JSONSchemaType<object>) {
-	// The endpoint ID is mandatory in UBL but optional in CII. We patch it
-	// to be optional in the schema and enforce it for UBL later, see
-	// https://github.com/gflohr/e-invoice-eu/issues/331
+	// Contrary to PEPPOL BIS Billing 3.0 UBL, BT-34 and BT-49 have a
+	// cardinality of 0..1 in EN 16931. Keep them optional in the base
+	// schema and enforce them only in CIUS formats that mandate electronic
+	// addresses (such as XRECHNUNG-UBL), see
+	// https://github.com/gflohr/e-invoice-eu/issues/331 and
+	// https://github.com/gflohr/e-invoice-eu/issues/706.
 	const customerParty =
 		schema.properties['ubl:Invoice'].properties[
 			'cac:AccountingCustomerParty'

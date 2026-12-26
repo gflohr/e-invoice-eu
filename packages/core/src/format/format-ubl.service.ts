@@ -73,15 +73,7 @@ export class FormatUBLService
 		}
 	}
 
-	patchSchema(schema: JSONSchemaType<Invoice>) {
-		/* The endpoint ID is mandatory for UBL.  */
-		schema.properties['ubl:Invoice'].properties[
-			'cac:AccountingCustomerParty'
-		].properties['cac:Party'].required.push('cbc:EndpointID');
-		schema.properties['ubl:Invoice'].properties[
-			'cac:AccountingSupplierParty'
-		].properties['cac:Party'].required.push('cbc:EndpointID');
-	}
+	public patchSchema(_schema: JSONSchemaType<Invoice>) {}
 
 	public patchInvoice(invoice: Invoice) {
 		// CII and UBL use different codes for the due date description code.
