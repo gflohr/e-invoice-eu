@@ -8,6 +8,7 @@ vi.mock('../utils/render-spreadsheet', () => ({
 }));
 
 import type { ExpandObject } from 'xmlbuilder2/lib/interfaces';
+import { invoiceSchema } from '../invoice/invoice.schema';
 import type { InvoiceServiceOptions } from '../invoice/invoice.service';
 import { FormatUBLService } from './format-ubl.service';
 
@@ -53,6 +54,24 @@ describe('UBL', () => {
 			service.customizationID,
 		);
 		expect(invoice['ubl:Invoice']['cbc:ProfileID']).toBe(service.profileID);
+	});
+
+	it('should keep cbc:EndpointID optional when patching the schema', () => {
+		const schema = structuredClone(invoiceSchema);
+
+		service.patchSchema(schema);
+
+		const supplierRequired =
+			schema.properties['ubl:Invoice'].properties[
+				'cac:AccountingSupplierParty'
+			].properties['cac:Party'].required;
+		const customerRequired =
+			schema.properties['ubl:Invoice'].properties[
+				'cac:AccountingCustomerParty'
+			].properties['cac:Party'].required;
+
+		expect(supplierRequired).not.toContain('cbc:EndpointID');
+		expect(customerRequired).not.toContain('cbc:EndpointID');
 	});
 
 	it('should generate XML', async () => {
