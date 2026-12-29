@@ -388,7 +388,7 @@ export class FormatFacturXService
 	) {
 		const encoder = new TextEncoder();
 		const data = invoiceMeta.subject;
-		const subtle: SubtleCrypto = this.getCrypto(require);
+		const subtle: SubtleCrypto = this.getCrypto();
 		const hash = await subtle.digest('SHA-512', encoder.encode(data));
 		const hashArray = Array.from(new Uint8Array(hash));
 		const hashHex = hashArray

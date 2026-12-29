@@ -568,6 +568,14 @@ describe('FormatFacturXService', () => {
 			);
 		});
 
+		it('should compute trailer ID via globalThis.crypto.subtle without require', async () => {
+			const pdfDoc = await PDFDocument.create();
+			await service['setTrailerInfoID'](pdfDoc, {
+				subject: 'INV-2027-ESM',
+			} as unknown as InvoiceMeta);
+			expect(pdfDoc.context.trailerInfo.ID).toBeDefined();
+		});
+
 		it('should use webcrypto.subtle where applicable', () => {
 			const savedCrypto = (
 				globalThis as unknown as Record<string, unknown>
