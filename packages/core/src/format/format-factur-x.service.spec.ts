@@ -572,7 +572,9 @@ describe('FormatFacturXService', () => {
 			const pdfDoc = await PDFDocument.create();
 			await service['setTrailerInfoID'](pdfDoc, {
 				subject: 'INV-2027-ESM',
-			} as unknown as InvoiceMeta);
+			} as unknown as Parameters<
+				(typeof service)['setTrailerInfoID']
+			>[1]);
 			expect(pdfDoc.context.trailerInfo.ID).toBeDefined();
 		});
 
